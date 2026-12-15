@@ -9,7 +9,7 @@ tags: [computer-experiments, calibration, uncertainty quantification, gaussian-p
 mermaid: true
 ---
 
-One of the questions I have spent some time thinking about early, in my research on computer model calibration is: "what exactly we are estimating when we calibrate an imperfect computer model?" It sounds like a simple question, but the more you think about it, the more interesting it becomes.
+One of the questions I have spent some time thinking about early, in my research on computer model calibration is: **"what exactly we are estimating when we calibrate an imperfect computer model?"** It sounds like a simple question, but the more you think about it, the more interesting it becomes.
 
 Suppose we drop a ball from different heights and record how long it takes to reach the ground. We have a mathematical model that describes the motion of the ball under gravity, and we would like to use our observations to estimate the acceleration due to gravity, $g$.
 
@@ -51,11 +51,11 @@ y^s(\mathbf{x},\boldsymbol{\theta})
 \delta(\mathbf{x}).
 $$
 
-The function $\delta$ is referred to as the *model discrepancy*. Its role is to account for the differences between the computer model and the physical process. A Gaussian process (GP) is then used to model this unknown function.
+The function $\delta$ is referred to as the **model discrepancy**. Its role is to account for the differences between the computer model and the physical process. A Gaussian process (GP) is then used to model this unknown function (and on $$y^s$$ when the simulator is expensive).
 
-I find this formulation quite intuitive. If our computer model cannot explain everything we observe in the physical system, why not introduce another function to account for what is missing?
+I find this formulation quite intuitive. **If our computer model cannot explain everything we observe in the physical system, why not introduce another function to account for what is missing?**
 
-Unfortunately, this introduces another problem.
+*Unfortunately, this introduces another problem.*
 
 If you are new to computer model calibration, I recommend the original paper by Kennedy and O'Hagan and [Chapter 8 of Robert Gramacy's book, Surrogates](https://bookdown.org/rbg/surrogates/chap8.html). The latter is freely available online and provides a nice introduction to calibration from both mathematical and computational perspectives.
 
@@ -73,15 +73,13 @@ $$
 
 Regardless of the value we choose for $\boldsymbol{\theta}$, there is a corresponding discrepancy function that gives us exactly the same physical process.
 
-In other words, we can change the calibration parameter and allow the discrepancy function to compensate for that change.
-
-This is what we refer to as the **identifiability problem** in computer model calibration.
+In other words, we can change the calibration parameter and allow the discrepancy function to compensate for that change. This is what we refer to as the **identifiability problem** in computer model calibration.
 
 Notice that this problem is not necessarily a consequence of having too few observations. Even if we knew the entire physical process $\zeta$, we would still have to decide which combination of the calibration parameter and the discrepancy function to use.
 
 Brynjarsdóttir and O'Hagan (2014) provide some interesting examples of how this confounding between the calibration parameters and the discrepancy function can affect our ability to learn about physical parameters.
 
-This brings us back to our original question: what should our calibration estimator converge to as we collect more observations?
+This brings us back to our original question: **what should our calibration estimator converge to as we collect more observations?**
 
 ## 1. Finding a target for calibration
 
@@ -125,13 +123,9 @@ $$
 \zeta(x)=4x+x\sin(5x).
 $$
 
-I like this example because, despite its simplicity, it illustrates several of the challenges we encounter when calibrating much more complicated computer models.
+I like this example because, despite its simplicity, it illustrates several of the challenges we encounter when calibrating much more complicated computer models. Our computer model is a straight line, whereas the physical process has a nonlinear component. Clearly, there is no value of $\theta$ for which the two functions are identical over the entire input space.
 
-Our computer model is a straight line, whereas the physical process has a nonlinear component. Clearly, there is no value of $\theta$ for which the two functions are identical over the entire input space.
-
-However, we can find the straight line that best approximates the physical process in the $L_2$ sense.
-
-To do this, we solve
+However, we can find the straight line that best approximates the physical process in the $L_2$ sense. To do this, we solve
 
 $$
 \theta_{L_2}
@@ -172,7 +166,7 @@ We can generate observations from $\zeta$, apply different calibration methods, 
 
 A calibration estimator that converges to this target is said to be *$L_2$-consistent*.
 
-The next question is whether the Kennedy–O'Hagan approach actually does this.
+**The next question is whether the Kennedy–O'Hagan approach actually does this.**
 
 ### Where does the Kennedy–O'Hagan estimator converge?
 
