@@ -9,21 +9,15 @@ tags: [computer-experiments, calibration, uncertainty quantification, gaussian-p
 mermaid: true
 ---
 
-One of the questions I have spent some time thinking about early in my research on computer model calibration is what exactly we are estimating when we calibrate an imperfect computer model.
-
-It sounds like a simple question, but the more you think about it, the more interesting it becomes.
+One of the questions I have spent some time thinking about early, in my research on computer model calibration is: "what exactly we are estimating when we calibrate an imperfect computer model?" It sounds like a simple question, but the more you think about it, the more interesting it becomes.
 
 Suppose we drop a ball from different heights and record how long it takes to reach the ground. We have a mathematical model that describes the motion of the ball under gravity, and we would like to use our observations to estimate the acceleration due to gravity, $g$.
 
-Now, suppose our model does not account for air resistance. Since air resistance slows down the ball, we may end up estimating a smaller value of $g$ to compensate for something missing in our model.
-
-Would collecting more observations solve this problem? Not necessarily. We may only become more confident about a value of $g$ that is different from its actual value.
+Now, suppose our model does not account for air resistance. Since air resistance slows down the ball, we may end up estimating a smaller value of $g$ to compensate for something missing in our model. Would collecting more observations solve this problem? Not necessarily. We may only become more confident about a value of $g$ that is different from its actual value.
 
 A similar example is discussed by Sauer and Gramacy in their discussion of [Marmin and Filippone (2022)](https://doi.org/10.1214/21-BA1293) on deep Gaussian processes for computer model calibration. [Brynjarsdóttir and O'Hagan (2014)](https://doi.org/10.1088/0266-5611/30/11/114007) also discuss this problem extensively and demonstrate the importance of incorporating scientific knowledge about model discrepancy when learning about physical parameters.
 
-This is one of the interesting challenges in computer model calibration. We often work with models that we know are imperfect, yet we want to use these models to learn something about the physical systems they represent.
-
-So, what should we expect our calibration methods to estimate?
+This is one of the interesting challenges in computer model calibration. We often work with models that we know are imperfect, yet we want to use these models to learn something about the physical systems they represent. So, what should we expect our calibration methods to estimate?
 
 In this post, I would like to explore this question through a series of beautiful results developed by Rui Tuo and C. F. Jeff Wu. I will also discuss some of the mathematical ideas behind their results, particularly those I find useful in studying the theoretical properties of calibration methods.
 
