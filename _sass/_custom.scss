@@ -123,3 +123,37 @@ ul.breadcrumbs {
 .archive__item::before {
   counter-increment: archive-item;
 }
+
+/* ==========================================================
+   Sidebar table of contents for blog posts
+   - ≥1280px: set aside a right-hand column and keep the TOC
+     in view while scrolling
+   - 925–1279px: theme default (floats beside the opening text)
+   - <925px: theme default (sits above the post)
+   ========================================================== */
+$toc-width: 250px;
+$toc-gap:   24px;
+
+@include breakpoint($large) {
+  .page__content > .sidebar__right {
+    width: 220px;              /* theme default is 'auto' */
+  }
+}
+
+@include breakpoint($x-large) {
+  /* Only posts that contain a TOC get the extra column */
+  .page__content:has(> .sidebar__right) {
+    padding-right: $toc-width + $toc-gap;
+  }
+
+  .page__content > .sidebar__right {
+    float: right;
+    position: sticky;
+    top: 2rem;
+    width: $toc-width;
+    margin-left: 0;
+    margin-right: -($toc-width + $toc-gap);   /* pull it into the column */
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;                         /* long TOCs scroll on their own */
+  }
+}
