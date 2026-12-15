@@ -23,22 +23,11 @@ In this post, I would like to explore this question through a series of beautifu
 
 ## A little background on computer model calibration
 
-Suppose we have a computer model
-
-$$
-y^s(\mathbf{x},\boldsymbol{\theta}),
-$$
-
-where $\mathbf{x}$ represents the inputs we can control in an experiment and $\boldsymbol{\theta}$ represents the unknown parameters we would like to estimate.
-
-In our falling ball example, $\mathbf{x}$ could represent the height from which the ball is dropped, and $\boldsymbol{\theta}$ could represent the acceleration due to gravity.
+Suppose we have a computer model $y^s(\mathbf{x},\boldsymbol{\theta}),$ where $\mathbf{x}$ represents the inputs we can control in an experiment and $\boldsymbol{\theta}$ represents the unknown parameters we would like to estimate. In our falling ball example, $\mathbf{x}$ could represent the height from which the ball is dropped, and $\boldsymbol{\theta}$ could represent the acceleration due to gravity.
 
 Let $\zeta(\mathbf{x})$ denote the true physical process. Suppose we observe noisy realizations of this process at $n$ locations:
 
-$$
-y_i^p=\zeta(\mathbf{x}_i)+e_i,
-\qquad i=1,\ldots,n,
-$$
+$$ y_i^p=\zeta(\mathbf{x}_i)+e_i, \qquad i=1,\ldots,n,$$
 
 where $e_i$ represents measurement noise.
 
@@ -62,9 +51,7 @@ y^s(\mathbf{x},\boldsymbol{\theta})
 \delta(\mathbf{x}).
 $$
 
-The function $\delta$ is referred to as the *model discrepancy*. Its role is to account for the differences between the computer model and the physical process.
-
-A Gaussian process (GP) is then used to model this unknown function.
+The function $\delta$ is referred to as the *model discrepancy*. Its role is to account for the differences between the computer model and the physical process. A Gaussian process (GP) is then used to model this unknown function.
 
 I find this formulation quite intuitive. If our computer model cannot explain everything we observe in the physical system, why not introduce another function to account for what is missing?
 
