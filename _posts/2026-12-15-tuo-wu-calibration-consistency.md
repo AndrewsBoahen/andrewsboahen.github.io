@@ -8,6 +8,8 @@ excerpt: "What happens when we try to estimate the unknown parameters of a compu
 tags: [computer-experiments, calibration, uncertainty quantification, gaussian-processes, RKHS Theory]
 mermaid: true
 ---
+* TOC
+{:toc}
 
 One of the questions I have spent some time thinking about early, in my research on computer model calibration is: **"what exactly we are estimating when we calibrate an imperfect computer model?"** It sounds like a simple question, but the more you think about it, the more interesting it becomes.
 
@@ -21,7 +23,7 @@ This is one of the interesting challenges in computer model calibration. We ofte
 
 In this post, I would like to explore this question through a series of beautiful results developed by Rui Tuo and C. F. Jeff Wu. I will also discuss some of the mathematical ideas behind their results, particularly those I find useful in studying the theoretical properties of calibration methods.
 
-## A little background on computer model calibration
+## 1. A little background on computer model calibration
 
 Suppose we have a computer model $y^s(\mathbf{x},\boldsymbol{\theta}),$ where $\mathbf{x}$ represents the inputs we can control in an experiment and $\boldsymbol{\theta}$ represents the unknown parameters we would like to estimate. In our falling ball example, $\mathbf{x}$ could represent the height from which the ball is dropped, and $\boldsymbol{\theta}$ could represent the acceleration due to gravity.
 
@@ -59,7 +61,7 @@ I find this formulation quite intuitive. **If our computer model cannot explain 
 
 If you are new to computer model calibration, I recommend the original paper by Kennedy and O'Hagan and [Chapter 8 of Robert Gramacy's book, Surrogates](https://bookdown.org/rbg/surrogates/chap8.html). The latter is freely available online and provides a nice introduction to calibration from both mathematical and computational perspectives.
 
-## The problem of identifiability
+## 2. The problem of identifiability
 
 Take another look at the Kennedy–O'Hagan formulation. For any value of $\boldsymbol{\theta}$, we can simply define
 
@@ -81,7 +83,7 @@ Brynjarsdóttir and O'Hagan (2014) provide some interesting examples of how this
 
 This brings us back to our original question: **what should our calibration estimator converge to as we collect more observations?**
 
-## 1. Finding a target for calibration
+## 3. Finding a target for calibration
 
 In their paper, [A theoretical framework for calibration in computer models: Parametrization, estimation and convergence properties](https://arxiv.org/abs/1508.07155), Tuo and Wu (2016) propose a rather natural answer to this question.
 
@@ -106,7 +108,7 @@ This is referred to as the $L_2$ calibration parameter.
 
 Geometrically, we can think of this as projecting the physical process onto the family of functions that our computer model can represent.
 
-### A simple example
+### 3.1 A simple example
 
 Let us consider a simple example from [Plumlee (2017)](https://doi.org/10.1080/01621459.2016.1211016), which I have also used in studying the properties of some calibration methods in my research.
 
@@ -166,7 +168,7 @@ We can generate observations from $\zeta$, apply different calibration methods, 
 
 A calibration estimator that converges to this target is said to be *$L_2$-consistent*. **The next question is whether the Kennedy–O'Hagan approach actually does this.**
 
-### Where does the Kennedy–O'Hagan estimator converge?
+### 3.2 Where does the Kennedy–O'Hagan estimator converge?
 
 This is where things get particularly interesting!
 
@@ -240,7 +242,7 @@ For instance, a kernel may strongly penalize rapidly varying functions. The cali
 
 I think this is a particularly important result. **We often think of the covariance kernel as something we choose to help us model an unknown function. Here, the choice of kernel can also determine what parameter we are estimating.**
 
-### A little bit of the mathematics behind the result
+### 3.3 A little bit of the mathematics behind the result
 
 One of the things I like about this proof is how it connects the properties of kernel interpolation to the consistency of a statistical estimator.
 
@@ -275,7 +277,7 @@ For readers interested in understanding these interpolation properties in more d
 
 Several of the mathematical tools used by Tuo and Wu in establishing their consistency results come from approximation theory. I find this connection particularly interesting because it shows how results developed for approximating functions can be used to establish the convergence properties of statistical estimators.
 
-### Can we make KOH $L_2$-consistent?
+### 3.4 Can we make KOH $L_2$-consistent?
 
 Interestingly, Tuo and Wu show that we can recover $L_2$ consistency by changing the correlation length of the discrepancy GP as more observations become available.
 
@@ -321,7 +323,7 @@ Also, if the discrepancy function is smooth, using a very short correlation leng
 
 So why not estimate the $L_2$ calibration parameter directly?
 
-### The direct $L_2$ calibration approach
+### 3.5 The direct $L_2$ calibration approach
 
 The idea is simple.
 
@@ -354,7 +356,7 @@ with an improved rate of $O(h^{2k})$ under stronger smoothness conditions.
 
 These results establish a nice connection between function approximation and parameter estimation. The better we can approximate the physical process, the better we can estimate its projection onto the family of computer models, provided the calibration problem is sufficiently regular.
 
-## 2. What happens when our observations are noisy?
+## 4. What happens when our observations are noisy?
 
 So far, we have assumed that the physical process can be observed without measurement noise.
 
@@ -396,7 +398,7 @@ $$
 
 Here, $\widehat{y}^s$ represents a surrogate for the computer model if the computer model itself is expensive to evaluate.
 
-### An interesting asymptotic result
+### 4.1 An interesting asymptotic result
 
 One might expect that since $\widehat{\zeta}$ is a nonparametric estimator, the calibration estimator would also converge at a nonparametric rate.
 
@@ -483,7 +485,7 @@ Think about estimating the mean of an unknown probability distribution. We may n
 
 A similar idea is at work here.
 
-### How do they obtain this result?
+### 4.2 How do they obtain this result?
 
 For those interested in the mathematics, the authors establish an asymptotic representation of the form
 
@@ -522,7 +524,7 @@ Once we have the asymptotic representation, however, the asymptotic normality re
 
 What I particularly like about this result is that the complicated problem of estimating a parameter through an unknown function eventually reduces to studying an average of independent random variables.
 
-### Why not just use least squares?
+### 4.3 Why not just use least squares?
 
 At this point, you might be wondering why we need to estimate the physical process first.
 
@@ -597,7 +599,7 @@ Furthermore, under normally distributed measurement errors and the regularity co
 
 This means that it achieves the best possible asymptotic covariance bound among regular estimators of the $L_2$ calibration parameter in the statistical model considered.
 
-## 3. Can a calibration method estimate the wrong parameter and still predict well?
+## 5. Can a calibration method estimate the wrong parameter and still predict well?
 
 This is another question I find particularly interesting.
 
@@ -629,7 +631,7 @@ Even if $\widehat{\boldsymbol{\theta}}$ is far from $\boldsymbol{\theta}_{L_2}$,
 
 Going back to our straight-line example, we may choose a slope different from $3.5653$ and still accurately reconstruct the nonlinear physical process by estimating an appropriate discrepancy function.
 
-### What do the theoretical results say?
+### 5.1 What do the theoretical results say?
 
 For noiseless physical observations and a Matérn discrepancy kernel with smoothness parameter $\nu$, the authors establish prediction error bounds of the form
 
@@ -648,7 +650,7 @@ Therefore, the convergence of the predictor does not require the convergence of 
 
 The authors also investigate prediction with noisy observations and establish optimal nonparametric convergence rates under their assumptions.
 
-### A mathematical idea I find useful
+### 5.2 A mathematical idea I find useful
 
 One of the tools used in establishing these prediction bounds is a sampling inequality.
 
@@ -688,7 +690,7 @@ The work of Tuo and Wu (2018) provides a theoretical justification for this pers
 
 Of course, if we are interested in learning something about the physical system through the estimated calibration parameters, accurate predictions alone may not be sufficient.
 
-## 4. What if we restrict what the discrepancy function can learn?
+## 6. What if we restrict what the discrepancy function can learn?
 
 Recall that the identifiability problem arises because the discrepancy function can compensate for changes in the calibration parameter.
 
@@ -731,7 +733,7 @@ At the $L_2$ calibration parameter, the discrepancy function is orthogonal to th
 
 These derivatives describe how the computer model changes when we vary its calibration parameters. They are often referred to as sensitivity functions.
 
-### Returning to our straight-line example
+### 6.1 Returning to our straight-line example
 
 For our computer model
 
@@ -783,7 +785,7 @@ This is a beautiful connection.
 
 Instead of explicitly minimizing the $L_2$ distance, we can use a property that the discrepancy function must satisfy at the $L_2$ calibration parameter.
 
-### How do we incorporate this into a Gaussian process?
+### 6.2 How do we incorporate this into a Gaussian process?
 
 Suppose $K$ is a covariance kernel that we would ordinarily use to model the discrepancy function.
 
@@ -864,7 +866,7 @@ For nonlinear computer models, however, the orthogonality condition alone does n
 
 This is one reason the additional assumptions in the theoretical results are important.
 
-### Other interesting developments
+### 6.3 Other interesting developments
 
 The idea of using projections and orthogonality to address the identifiability problem in computer model calibration appears in several interesting papers.
 
@@ -878,7 +880,7 @@ Although these methods approach the problem differently, they share a common mot
 
 Some of these ideas have also influenced how I think about identifiability in non-additive calibration models.
 
-## Putting the results together
+## 7. Putting the results together
 
 Let us take a moment to appreciate how these ideas have developed.
 
@@ -904,7 +906,7 @@ Here is a quick summary of the results. The properties listed in the table are u
 | Two-step $L_2$ calibration | $\boldsymbol{\theta}_{L_2}$ | Consistency and semiparametric efficiency |
 | Projected kernel calibration | $\boldsymbol{\theta}_{L_2}$ | Consistency and semiparametric efficiency in a one-step framework |
 
-## Some thoughts from my research
+## 8. Some thoughts from my research
 
 Much of the discussion in this post is based on additive calibration models, where we assume that the differences between the computer model and the physical process can be represented as
 
@@ -962,9 +964,9 @@ Understanding this trade-off, particularly in non-additive calibration models, i
 
 I also find it interesting how seemingly different mathematical tools come together in addressing these problems. Gaussian processes, functional analysis, approximation theory, optimization, and asymptotic statistics all have a role to play.
 
-I hope to share more of my work on some of these questions in subsequent posts.
+I hope to share more of my work on some of these questions in subsequent posts!
 
-## Final thoughts
+## 9. Final thoughts
 
 Going back to our falling ball example, we now have a better understanding of why collecting more observations may not necessarily help us recover the actual acceleration due to gravity.
 
