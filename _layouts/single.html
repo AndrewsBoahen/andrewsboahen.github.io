@@ -110,7 +110,25 @@ layout: default
       sidebar.classList.add('has-toc');
       document.body.classList.add('toc-in-sidebar');
     })();
+        /* Collapsible TOC: subsections stay hidden until their section is clicked */
+    (function () {
+      document.querySelectorAll('.toc__menu').forEach(function (menu) {
+        menu.querySelectorAll(':scope > li').forEach(function (item) {
+          var link = item.querySelector(':scope > a');
+          if (!link || !item.querySelector(':scope > ul')) return;
+          item.classList.add('has-children');
+          link.addEventListener('click', function () {
+            /* open this section, close the others (the link still jumps to the section) */
+            menu.querySelectorAll(':scope > li.is-open').forEach(function (other) {
+              if (other !== item) other.classList.remove('is-open');
+            });
+            item.classList.add('is-open');
+          });
+        });
+      });
+    })();
   </script>
+
   
   {% comment %}<!-- only show related on a post page when not disabled -->{% endcomment %}
   {% if page.id and page.related and site.related_posts.size > 0 %}
