@@ -227,3 +227,27 @@ $toc-section-blue: #87CEEB;
     }
   }
 }
+
+/* ==========================================================
+   Justified body text across the site
+   ========================================================== */
+.page__content p,
+.page__content li,
+.page__content blockquote,
+.page__content dd,
+.archive__item-excerpt {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;            /* splits long words to avoid large gaps */
+  -webkit-hyphens: auto;    /* Safari */
+}
+
+/* keep these left-aligned: short lines look odd when justified */
+.page__content .toc li,
+.page__content td,
+.page__content th,
+.page__content figcaption,
+.sidebar,
+.sidebar__toc li {
+  text-align: left;
+}
