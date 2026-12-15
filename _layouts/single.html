@@ -97,6 +97,21 @@ layout: default
 {% endif %}
   </article>
 
+    {% comment %}Copy the post's table of contents into the left sidebar (replaces the author profile on wide screens){% endcomment %}
+  <script>
+    (function () {
+      var toc = document.querySelector('.page__content > .sidebar__right');
+      var sidebar = document.querySelector('#main > .sidebar');
+      if (!toc || !sidebar) return;
+      var wrap = document.createElement('div');
+      wrap.className = 'sidebar__toc';
+      wrap.appendChild(toc.cloneNode(true));
+      sidebar.appendChild(wrap);
+      sidebar.classList.add('has-toc');
+      document.body.classList.add('toc-in-sidebar');
+    })();
+  </script>
+  
   {% comment %}<!-- only show related on a post page when not disabled -->{% endcomment %}
   {% if page.id and page.related and site.related_posts.size > 0 %}
     <div class="page__related">
