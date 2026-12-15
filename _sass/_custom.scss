@@ -174,3 +174,56 @@ ul.breadcrumbs {
     display: none;
   }
 }
+
+/* ==========================================================
+   Table of contents colours and collapsible subsections
+   (applies to the TOC in the sidebar and in the post)
+   ========================================================== */
+$toc-header-green: #2e7d32;
+$toc-section-blue: #1a5fb4;
+
+.toc {
+  /* extra 'header' in the selector so this beats the theme's rule,
+     which is loaded after this file */
+  header .nav__title {
+    background: $toc-header-green;
+    color: #fff;
+  }
+
+  .toc__menu {
+    /* top-level sections in blue */
+    > li > a {
+      color: $toc-section-blue;
+    }
+
+    a:hover {
+      color: $toc-section-blue;
+      background: rgba($toc-section-blue, 0.08);
+    }
+
+    /* subsections hidden until their section is clicked */
+    li > ul {
+      display: none;
+    }
+
+    li.is-open > ul {
+      display: block;
+    }
+
+    li.is-open > ul li {
+      display: block;   /* override the theme's small-screen hiding */
+    }
+
+    /* small arrow showing which sections can expand */
+    > li.has-children > a::after {
+      content: "\25B8";        /* ▸ */
+      float: right;
+      margin-left: 0.4em;
+      transition: transform 0.15s ease;
+    }
+
+    > li.has-children.is-open > a::after {
+      transform: rotate(90deg);
+    }
+  }
+}
