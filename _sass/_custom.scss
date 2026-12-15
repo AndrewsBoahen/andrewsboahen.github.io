@@ -125,35 +125,52 @@ ul.breadcrumbs {
 }
 
 /* ==========================================================
-   Sidebar table of contents for blog posts
-   - ≥1280px: set aside a right-hand column and keep the TOC
-     in view while scrolling
-   - 925–1279px: theme default (floats beside the opening text)
-   - <925px: theme default (sits above the post)
+   Table of contents in the LEFT sidebar on blog posts
+   The post's {% include toc %} box is copied into the left
+   sidebar by a short script in _layouts/single.html.
+   - >= $large (925px): TOC replaces the author profile on the
+     left; the copy inside the post is hidden
+   - <  $large: author profile and in-post TOC as usual
    ========================================================== */
-$toc-width: 250px;
-$toc-gap:   24px;
-
-@include breakpoint($large) {
-  .page__content > .sidebar__right {
-    width: 220px;              /* theme default is 'auto' */
-  }
+.sidebar__toc {
+  display: none;
 }
 
-@include breakpoint($x-large) {
-  /* Only posts that contain a TOC get the extra column */
-  .page__content:has(> .sidebar__right) {
-    padding-right: $toc-width + $toc-gap;
+@include breakpoint($large) {
+  /* hide the author profile and anything else in the sidebar */
+  .sidebar.has-toc > :not(.sidebar__toc) {
+    display: none;
   }
 
-  .page__content > .sidebar__right {
-    float: right;
-    position: sticky;
-    top: 2rem;
-    width: $toc-width;
-    margin-left: 0;
-    margin-right: -($toc-width + $toc-gap);   /* pull it into the column */
-    max-height: calc(100vh - 4rem);
-    overflow-y: auto;                         /* long TOCs scroll on their own */
+  .sidebar.has-toc > .sidebar__toc {
+    display: block;
+    padding-bottom: 2em;   /* room to scroll to the last entry */
+
+    /* undo the theme's right-float styling for this copy */
+    .sidebar__right {
+      float: none;
+      width: auto;
+      margin: 0;
+    }
+
+    .toc {
+      text-transform: none;   /* easier to read in a narrow column */
+      letter-spacing: 0;
+    }
+
+    .toc__menu a {
+      font-size: 0.8rem;
+      padding: 0.4rem 0.75rem;
+    }
+
+    .toc__menu li ul > li a {
+      padding-left: 1.5rem;
+      font-size: 0.75rem;
+    }
+  }
+
+  /* hide the original box inside the post text */
+  .toc-in-sidebar .page__content > .sidebar__right {
+    display: none;
   }
 }
