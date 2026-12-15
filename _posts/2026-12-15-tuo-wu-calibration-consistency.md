@@ -8,8 +8,7 @@ excerpt: "What happens when we try to estimate the unknown parameters of a compu
 tags: [computer-experiments, calibration, uncertainty quantification, gaussian-processes, RKHS Theory]
 mermaid: true
 ---
-* TOC
-{:toc}
+{% include toc title="Contents" %}
 
 One of the questions I have spent some time thinking about early, in my research on computer model calibration is: **"what exactly we are estimating when we calibrate an imperfect computer model?"** It sounds like a simple question, but the more you think about it, the more interesting it becomes.
 
