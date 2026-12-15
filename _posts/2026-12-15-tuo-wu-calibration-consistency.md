@@ -207,9 +207,7 @@ $$
 
 where $\widehat{\epsilon}_{\boldsymbol{\theta}}$ is the kernel interpolant of the observed discrepancies.
 
-So, what the Kennedy–O'Hagan estimator is doing in this setting is minimizing the RKHS norm of the interpolated discrepancy.
-
-Tuo and Wu show that, under some regularity assumptions, as our experimental design becomes increasingly dense,
+So, what the Kennedy–O'Hagan estimator is doing in this setting is minimizing the RKHS norm of the interpolated discrepancy. Tuo and Wu show that, under some regularity assumptions, as our experimental design becomes increasingly dense,
 
 $$
 \widehat{\boldsymbol{\theta}}_{\mathrm{KOH}}
@@ -252,8 +250,8 @@ $$
 \begin{aligned}
 \|\epsilon_{\boldsymbol{\theta}}\|^2_{\mathcal{N}_{\Phi}}
 ={}&
-\|\widehat{\epsilon}_{\boldsymbol{\theta}}\|^2_{\mathcal{N}_{\Phi}}\\
-&+
+\|\widehat{\epsilon}_{\boldsymbol{\theta}}\|^2_{\mathcal{N}_{\Phi}}
++
 \|\epsilon_{\boldsymbol{\theta}}
 -\widehat{\epsilon}_{\boldsymbol{\theta}}\|^2_{\mathcal{N}_{\Phi}}.
 \end{aligned}
