@@ -1,17 +1,15 @@
-
 ---
+layout: single
 title: "What Are We Really Estimating in Computer Model Calibration?"
-date: 2026-12-01
-permalink: /posts/2026/15/tuo-wu-calibration-consistency/
+collection: posts
+permalink: /posts/2026-12-15-tuo-wu-calibration-consistency/
+date: 2026-12-15
 excerpt: "What happens when we try to estimate the unknown parameters of a computer model that we already know is imperfect? A journey through some interesting theoretical results in computer model calibration."
-tags:
-  - computer experiments
-  - calibration
-  - Gaussian processes
-  - uncertainty quantification
+tags: [computer-experiments, calibration, uncertainty quantification, gaussian-processes, RKHS Theory]
+mermaid: true
 ---
 
-One of the questions I have spent some time thinking about in my research on computer model calibration is what exactly we are estimating when we calibrate an imperfect computer model.
+One of the questions I have spent some time thinking about early in my research on computer model calibration is what exactly we are estimating when we calibrate an imperfect computer model.
 
 It sounds like a simple question, but the more you think about it, the more interesting it becomes.
 
