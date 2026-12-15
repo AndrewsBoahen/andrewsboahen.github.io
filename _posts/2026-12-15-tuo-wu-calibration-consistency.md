@@ -164,13 +164,11 @@ Although our computer model is imperfect, we now have a well-defined parameter t
 
 We can generate observations from $\zeta$, apply different calibration methods, and investigate whether their estimates approach $3.5653$ as the number of observations increases.
 
-A calibration estimator that converges to this target is said to be *$L_2$-consistent*.
-
-**The next question is whether the Kennedy–O'Hagan approach actually does this.**
+A calibration estimator that converges to this target is said to be *$L_2$-consistent*. **The next question is whether the Kennedy–O'Hagan approach actually does this.**
 
 ### Where does the Kennedy–O'Hagan estimator converge?
 
-This is where things get particularly interesting.
+This is where things get particularly interesting!
 
 For simplicity, suppose we can observe the physical process without measurement noise. Let
 
@@ -182,9 +180,7 @@ $$
 y^s(\mathbf{x},\boldsymbol{\theta})
 $$
 
-denote the discrepancy associated with a particular calibration parameter.
-
-Under the simplified Kennedy–O'Hagan likelihood formulation studied by Tuo and Wu (2016), with a fixed discrepancy correlation kernel, the calibration estimator can be written as
+denote the discrepancy associated with a particular calibration parameter. Under the simplified Kennedy–O'Hagan likelihood formulation studied by Tuo and Wu (2016), with a fixed discrepancy correlation kernel, the calibration estimator can be written as
 
 $$
 \widehat{\boldsymbol{\theta}}_{\mathrm{KOH}}
@@ -195,13 +191,9 @@ $$
 \boldsymbol{\epsilon}_{\boldsymbol{\theta}},
 $$
 
-where $\mathbf{\Phi}$ is the correlation matrix of the discrepancy GP and $\boldsymbol{\epsilon}_{\boldsymbol{\theta}}$ is the vector of discrepancies evaluated at the observed locations.
+where $\mathbf{\Phi}$ is the correlation matrix of the discrepancy GP and $\boldsymbol{\epsilon}_{\boldsymbol{\theta}}$ is the vector of discrepancies evaluated at the observed locations. To understand what happens to this estimator, we need a little background on **reproducing kernel Hilbert spaces (RKHS)** (you can check my [blog](https://andrewsboahen.github.io/posts/2199-01-01-future-post/) for a more extended review).
 
-To understand what happens to this estimator, we need a little background on reproducing kernel Hilbert spaces (RKHS).
-
-Every positive definite kernel $\Phi$ has an associated function space, denoted here by $\mathcal{N}_{\Phi}$, with its own norm.
-
-One way to think about this norm is that it measures the complexity of a function relative to the kernel. A function that is considered simple by one kernel may be considered quite complex by another.
+Every positive definite kernel $\Phi$ has an associated function space, denoted here by $\mathcal{N}_{\Phi}$, with its own norm. One way to think about this norm is that it measures the complexity of a function relative to the kernel. A function that is considered simple by one kernel may be considered quite complex by another.
 
 An interesting property of kernel interpolation is that
 
@@ -234,9 +226,7 @@ $$
 \|\epsilon(\cdot,\boldsymbol{\theta})\|^2_{\mathcal{N}_{\Phi}}.
 $$
 
-Compare this with our earlier definition of $\boldsymbol{\theta}_{L_2}$.
-
-The two expressions look very similar. The difference is in the norm being minimized.
+Compare this with our earlier definition of $\boldsymbol{\theta}_{L_2}$. The two expressions look very similar. The difference is in the norm being minimized.
 
 While $\boldsymbol{\theta}_{L_2}$ minimizes the integrated squared discrepancy, $\boldsymbol{\theta}'$ minimizes the RKHS norm of the discrepancy.
 
@@ -246,11 +236,11 @@ $$
 \boldsymbol{\theta}'\neq\boldsymbol{\theta}_{L_2}.
 $$
 
-This means that the limiting value of our calibration estimator can depend on the kernel we choose for the discrepancy GP.
+**This means that the limiting value of our calibration estimator can depend on the kernel we choose for the discrepancy GP.**
 
 For instance, a kernel may strongly penalize rapidly varying functions. The calibration procedure may therefore prefer a parameter that leaves behind a smooth but relatively large discrepancy over one that produces a smaller but more oscillatory discrepancy.
 
-I think this is a particularly important result. We often think of the covariance kernel as something we choose to help us model an unknown function. Here, the choice of kernel can also determine what parameter we are estimating.
+I think this is a particularly important result. **We often think of the covariance kernel as something we choose to help us model an unknown function. Here, the choice of kernel can also determine what parameter we are estimating.**
 
 ### A little bit of the mathematics behind the result
 
