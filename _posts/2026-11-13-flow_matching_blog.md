@@ -8,7 +8,7 @@ tags: [generative models, flow matching, differential equations]
 mermaid: true
 ---
 
-*An intuitive and mathematical introduction with worked examples in one and two dimensions.*
+{% include toc title="Contents" %}
 
 I thought about  writing this post as I am learning/reading about flow matching in order to present it in our reading group (Dr. Sung's reading group). Generative modeling is a fascinating field to me and I am always interested in reading about and interacting with the ideas in the field. What baffles me mostly is the bijection we can establish between the core ideas and some basic concepts we learnt in either high school or during early undergrad days.
 
