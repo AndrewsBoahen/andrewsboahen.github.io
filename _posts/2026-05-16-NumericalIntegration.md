@@ -8,6 +8,8 @@ tags: [Numerical Integration, uncertainty quantification, Applications in nuclea
 mermaid: true
 ---
 
+{% include toc title="Contents" %}
+
 Numerical integration is one of those mathematical tools that appears almost everywhere in scientific computing. Whether we are estimating expectations, quantifying uncertainty, calibrating computer models, or solving inverse problems, we frequently encounter integrals that cannot be evaluated analytically.
 
 A general integral takes the form
