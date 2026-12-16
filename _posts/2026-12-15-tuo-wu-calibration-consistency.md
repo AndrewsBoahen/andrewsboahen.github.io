@@ -458,7 +458,7 @@ $$
 \widehat{\boldsymbol{\theta}}_{L_2}
 -
 \boldsymbol{\theta}_{L_2}
-& =
+&=
 2\mathbf{V}^{-1}
 \frac{1}{n}
 \sum_{i=1}^n
@@ -484,9 +484,7 @@ What I particularly like about this result is that the complicated problem of es
 
 ### 4.3 Why not just use least squares?
 
-At this point, you might be wondering why we need to estimate the physical process first.
-
-Why not simply solve
+At this point, you might be wondering why we need to estimate the physical process first. Why not simply solve
 
 $$
 \widehat{\boldsymbol{\theta}}_{\mathrm{LS}}
@@ -547,13 +545,9 @@ $$
 
 The additional term in the least squares covariance comes from the discrepancy between the computer model and the physical process.
 
-When the computer model is imperfect, the discrepancies evaluated at the randomly sampled input locations can introduce an additional source of variability into the least squares estimator.
+When the computer model is imperfect, the discrepancies evaluated at the randomly sampled input locations can introduce an additional source of variability into the least squares estimator. The two-step $L_2$ calibration approach avoids this additional source of asymptotic variability.
 
-The two-step $L_2$ calibration approach avoids this additional source of asymptotic variability.
-
-Furthermore, under normally distributed measurement errors and the regularity conditions considered in the paper, the $L_2$ calibration estimator is shown to be semiparametrically efficient.
-
-This means that it achieves the best possible asymptotic covariance bound among regular estimators of the $L_2$ calibration parameter in the statistical model considered.
+Furthermore, under normally distributed measurement errors and the regularity conditions considered in the paper, the $L_2$ calibration estimator is shown to be semiparametrically efficient. This means that it achieves the best possible asymptotic covariance bound among regular estimators of the $L_2$ calibration parameter in the statistical model considered.
 
 ## 5. Can a calibration method estimate the wrong parameter and still predict well?
 
