@@ -454,7 +454,7 @@ For those interested in the mathematics, the authors establish an asymptotic rep
 
 $$
 \begin{aligned}
-&
+
 \widehat{\boldsymbol{\theta}}_{L_2}
 -
 \boldsymbol{\theta}_{L_2}
