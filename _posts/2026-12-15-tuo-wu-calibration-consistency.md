@@ -438,21 +438,15 @@ The expectations here are taken with respect to the uniform distribution on $\Om
 
 In other words, we can estimate the calibration parameter at the usual parametric rate of $n^{-1/2}$, even though we are estimating the physical process nonparametrically. **Why is this possible?**
 
-The calibration parameter does not require us to estimate every feature of the physical process equally well. Rather, it depends on certain integrated quantities involving the physical process and the derivatives of the computer model.
-
-In particular, quantities of the form $
+The calibration parameter does not require us to estimate every feature of the physical process equally well. Rather, it depends on certain integrated quantities involving the physical process and the derivatives of the computer model. In particular, quantities of the form $
 \int_\Omega
 \widehat{\zeta}(\mathbf{x})
 \frac{\partial y^s(\mathbf{x},\boldsymbol{\theta})}
 {\partial\boldsymbol{\theta}}
 d\mathbf{x}
-$ play an important role.
+$ play an important role. 
 
-Estimating these integrated quantities can be considerably easier than estimating the entire function.
-
-Think about estimating the mean of an unknown probability distribution. We may not be able to estimate its entire density very accurately, but we can still estimate its mean at the parametric rate, provided its variance is finite.
-
-A similar idea is at work here.
+Estimating these integrated quantities can be considerably easier than estimating the entire function. Think about estimating the mean of an unknown probability distribution. We may not be able to estimate its entire density very accurately, but we can still estimate its mean at the parametric rate, provided its variance is finite. A similar idea is at work here.
 
 ### 4.2 How do they obtain this result?
 
@@ -464,8 +458,7 @@ $$
 \widehat{\boldsymbol{\theta}}_{L_2}
 -
 \boldsymbol{\theta}_{L_2}
-\\
-&\quad =
+& =
 2\mathbf{V}^{-1}
 \frac{1}{n}
 \sum_{i=1}^n
@@ -479,17 +472,13 @@ $$
 
 Obtaining this representation is the difficult part of the proof.
 
-The authors combine the first-order conditions of the kernel ridge regression estimator and the calibration estimator, together with some empirical process arguments.
-
-Among the conditions used in their analysis are restrictions on the regularization parameter, including
+The authors combine the first-order conditions of the kernel ridge regression estimator and the calibration estimator, together with some empirical process arguments. Among the conditions used in their analysis are restrictions on the regularization parameter, including
 
 $$
 \lambda_n=o(n^{-1/2}),
 $$
 
-as well as conditions on the accuracy of the computer model surrogate when the computer model is expensive to evaluate.
-
-Once we have the asymptotic representation, however, the asymptotic normality result follows from the central limit theorem.
+as well as conditions on the accuracy of the computer model surrogate when the computer model is expensive to evaluate. Once we have the asymptotic representation, however, the asymptotic normality result follows from the central limit theorem.
 
 What I particularly like about this result is that the complicated problem of estimating a parameter through an unknown function eventually reduces to studying an average of independent random variables.
 
@@ -509,9 +498,7 @@ y_i^p-y^s(\mathbf{x}_i,\boldsymbol{\theta})
 \right]^2?
 $$
 
-This is certainly a reasonable approach. In fact, the authors show that least squares is also $L_2$-consistent under suitable conditions.
-
-The difference is in the asymptotic variance.
+This is certainly a reasonable approach. In fact, the authors show that least squares is also $L_2$-consistent under suitable conditions. **The difference is in the asymptotic variance.**
 
 To understand this, let
 
