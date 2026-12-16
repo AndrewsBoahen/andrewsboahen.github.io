@@ -551,21 +551,15 @@ Furthermore, under normally distributed measurement errors and the regularity co
 
 ## 5. Can a calibration method estimate the wrong parameter and still predict well?
 
-This is another question I find particularly interesting.
+This is another question I find particularly interesting. We have established that the conventional Kennedy–O'Hagan estimator is not generally $L_2$-consistent. Does that mean we should stop using the method?
 
-We have established that the conventional Kennedy–O'Hagan estimator is not generally $L_2$-consistent. Does that mean we should stop using the method?
+Not quite!
 
-Not quite.
+In [Prediction based on the Kennedy–O'Hagan calibration model: Asymptotic consistency and other properties](https://arxiv.org/abs/1703.01326), Tuo and Wu (2018) investigate the predictive properties of the Kennedy–O'Hagan framework. Their results demonstrate that a method can be inconsistent in estimating the calibration parameter and still be consistent in predicting the physical process.
 
-In [Prediction based on the Kennedy–O'Hagan calibration model: Asymptotic consistency and other properties](https://arxiv.org/abs/1703.01326), Tuo and Wu (2018) investigate the predictive properties of the Kennedy–O'Hagan framework.
-
-Their results demonstrate that a method can be inconsistent in estimating the calibration parameter and still be consistent in predicting the physical process.
-
-To see why, recall that our prediction of the physical process is not based solely on
-
-$$
+To see why, recall that our prediction of the physical process is not based solely on $
 y^s(\mathbf{x},\widehat{\boldsymbol{\theta}}).
-$$
+$
 
 We also have the estimated discrepancy function:
 
@@ -594,9 +588,7 @@ $$
 
 under suitable assumptions.
 
-The particularly interesting aspect of this result is that the bound holds uniformly over the calibration parameter space considered in the paper.
-
-Therefore, the convergence of the predictor does not require the convergence of the calibration estimator to $\boldsymbol{\theta}_{L_2}$.
+The particularly interesting aspect of this result is that the bound holds uniformly over the calibration parameter space considered in the paper. Therefore, the convergence of the predictor does not require the convergence of the calibration estimator to $\boldsymbol{\theta}_{L_2}$.
 
 The authors also investigate prediction with noisy observations and establish optimal nonparametric convergence rates under their assumptions.
 
@@ -617,17 +609,11 @@ Here, $H^{\nu+d/2}(\Omega)$ is a Sobolev space that characterizes the smoothness
 
 Although the expression looks a little intimidating, the idea is quite simple.
 
-If a smooth function is zero at many locations that are sufficiently close to one another, there is a limit to how much the function can vary between those locations, provided its smoothness norm remains bounded.
+If a smooth function is zero at many locations that are sufficiently close to one another, there is a limit to how much the function can vary between those locations, provided its smoothness norm remains bounded. As the design becomes denser, the function is forced to become smaller everywhere.
 
-As the design becomes denser, the function is forced to become smaller everywhere.
+Combining this observation with the relationship between Matérn kernels and Sobolev spaces allows the authors to establish prediction error bounds. Wendland (2005) provides a detailed treatment of many of the approximation-theoretic tools underlying these arguments.
 
-Combining this observation with the relationship between Matérn kernels and Sobolev spaces allows the authors to establish prediction error bounds.
-
-Wendland (2005) provides a detailed treatment of many of the approximation-theoretic tools underlying these arguments.
-
-I find these arguments particularly useful when studying the predictive properties of Gaussian process-based calibration methods.
-
-The broader lesson from this paper is that we should distinguish between two objectives:
+I find these arguments particularly useful when studying the predictive properties of Gaussian process-based calibration methods. The broader lesson from this paper is that we should distinguish between two objectives:
 
 - Learning the unknown parameters of a computer model.
 - Predicting the physical process represented by the computer model.
