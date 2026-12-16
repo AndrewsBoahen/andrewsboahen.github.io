@@ -820,15 +820,9 @@ Some of these ideas have also influenced how I think about identifiability in no
 
 Let us take a moment to appreciate how these ideas have developed.
 
-We started with the Kennedy–O'Hagan framework, which introduced a flexible discrepancy function to account for the imperfections in a computer model.
+We started with the Kennedy–O'Hagan framework, which introduced a flexible discrepancy function to account for the imperfections in a computer model. We then realized that this flexibility makes it difficult to identify the calibration parameters.
 
-We then realized that this flexibility makes it difficult to identify the calibration parameters.
-
-Tuo and Wu addressed this by defining the $L_2$ calibration parameter and showing that conventional Kennedy–O'Hagan calibration generally converges to a different target in the setting they studied.
-
-They also established that directly estimating the $L_2$ calibration parameter gives us an estimator that is not only consistent but also asymptotically efficient under appropriate conditions.
-
-Interestingly, they showed that the Kennedy–O'Hagan framework remains useful for prediction, despite its limitations in parameter estimation.
+Tuo and Wu addressed this by defining the $L_2$ calibration parameter and showing that conventional Kennedy–O'Hagan calibration generally converges to a different target in the setting they studied. They also established that directly estimating the $L_2$ calibration parameter gives us an estimator that is not only consistent but also asymptotically efficient under appropriate conditions. Interestingly, they showed that the Kennedy–O'Hagan framework remains useful for prediction, despite its limitations in parameter estimation.
 
 Finally, by introducing orthogonality into the discrepancy model, we can construct calibration methods that address the confounding problem while retaining much of the flexibility of Gaussian process-based calibration.
 
@@ -836,7 +830,7 @@ Here is a quick summary of the results. The properties listed in the table are u
 
 | Method | Calibration target | Main theoretical property |
 |:---|:---|:---|
-| Conventional KOH | Kernel-dependent target in the fixed-kernel setting | Prediction consistency |
+| KOH | Kernel-dependent target in the fixed-kernel setting | Prediction consistency |
 | Modified KOH | $\boldsymbol{\theta}_{L_2}$ | Consistency with a prescribed shrinking correlation length |
 | Least squares | $\boldsymbol{\theta}_{L_2}$ | Consistency |
 | Two-step $L_2$ calibration | $\boldsymbol{\theta}_{L_2}$ | Consistency and semiparametric efficiency |
