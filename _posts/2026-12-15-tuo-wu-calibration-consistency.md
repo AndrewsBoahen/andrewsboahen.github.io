@@ -169,9 +169,7 @@ A calibration estimator that converges to this target is said to be *$L_2$-consi
 
 ### 3.2 Where does the Kennedy–O'Hagan estimator converge?
 
-This is where things get particularly interesting!
-
-For simplicity, suppose we can observe the physical process without measurement noise. Let
+This is where things get particularly interesting! For simplicity, suppose we can observe the physical process without measurement noise. Let
 
 $$
 \epsilon(\mathbf{x},\boldsymbol{\theta})
@@ -225,9 +223,7 @@ $$
 \|\epsilon(\cdot,\boldsymbol{\theta})\|^2_{\mathcal{N}_{\Phi}}.
 $$
 
-Compare this with our earlier definition of $\boldsymbol{\theta}_{L_2}$. The two expressions look very similar. The difference is in the norm being minimized.
-
-While $\boldsymbol{\theta}_{L_2}$ minimizes the integrated squared discrepancy, $\boldsymbol{\theta}'$ minimizes the RKHS norm of the discrepancy.
+Compare this with our earlier definition of $\boldsymbol{\theta}_{L_2}$. The two expressions look very similar. The difference is in the norm being minimized. While $\boldsymbol{\theta}_{L_2}$ minimizes the integrated squared discrepancy, $\boldsymbol{\theta}'$ minimizes the RKHS norm of the discrepancy.
 
 In general,
 
@@ -260,17 +256,13 @@ $$
 
 This is essentially the Pythagorean theorem, but in a function space.
 
-To establish convergence of the calibration estimator, the authors show that the last term becomes sufficiently small, uniformly over the calibration parameter space.
-
-Consequently, the objective function we minimize using finitely many observations approaches the population objective
+To establish convergence of the calibration estimator, the authors show that the last term becomes sufficiently small, uniformly over the calibration parameter space. Consequently, the objective function we minimize using finitely many observations approaches the population objective
 
 $$
 \|\epsilon_{\boldsymbol{\theta}}\|^2_{\mathcal{N}_{\Phi}}.
 $$
 
-Under appropriate conditions, including the uniqueness of the population minimizer, the minimizer of the estimated objective then converges to the minimizer of the population objective.
-
-This idea of establishing uniform convergence of an objective function and subsequently establishing convergence of its minimizer appears quite often in statistical theory. We will encounter a similar idea in the other results.
+Under appropriate conditions, including the uniqueness of the population minimizer, the minimizer of the estimated objective then converges to the minimizer of the population objective. This idea of establishing uniform convergence of an objective function and subsequently establishing convergence of its minimizer appears quite often in statistical theory. We will encounter a similar idea in the other results.
 
 For readers interested in understanding these interpolation properties in more detail, I recommend Holger Wendland's book, [Scattered Data Approximation (2005)](https://doi.org/10.1017/CBO9780511617539).
 
@@ -278,9 +270,7 @@ Several of the mathematical tools used by Tuo and Wu in establishing their consi
 
 ### 3.4 Can we make KOH $L_2$-consistent?
 
-Interestingly, Tuo and Wu show that we can recover $L_2$ consistency by changing the correlation length of the discrepancy GP as more observations become available.
-
-Suppose our kernel has the form
+Interestingly, Tuo and Wu show that we can recover $L_2$ consistency by changing the correlation length of the discrepancy GP as more observations become available. Suppose our kernel has the form
 
 $$
 R(\mathbf{x};\phi)
@@ -312,21 +302,15 @@ $$
 
 It essentially measures how far the most poorly covered location in our input space is from the nearest observation. The better our design covers the input space, the smaller the fill distance becomes.
 
-The two conditions above are quite intuitive when considered together. We want the correlation length to decrease, but we also need enough observations to capture the increasingly local behavior of the discrepancy GP.
+The two conditions above are quite intuitive when considered together. We want the correlation length to decrease, but we also need enough observations to capture the increasingly local behavior of the discrepancy GP. Mathematically, under the conditions considered in the paper, an appropriately normalized RKHS norm approaches the $L_2$ norm as the correlation length decreases.
 
-Mathematically, under the conditions considered in the paper, an appropriately normalized RKHS norm approaches the $L_2$ norm as the correlation length decreases.
-
-There is, however, a practical limitation. The result does not guarantee that estimating the correlation length using maximum likelihood will automatically satisfy these conditions.
-
-Also, if the discrepancy function is smooth, using a very short correlation length may not be particularly desirable for prediction.
+There is, however, a practical limitation. The result does not guarantee that estimating the correlation length using maximum likelihood will automatically satisfy these conditions. Also, if the discrepancy function is smooth, using a very short correlation length may not be particularly desirable for prediction.
 
 So why not estimate the $L_2$ calibration parameter directly?
 
 ### 3.5 The direct $L_2$ calibration approach
 
-The idea is simple.
-
-We first construct an estimate, $\widehat{\zeta}$, of the physical process using the available observations. We then find the computer model that is closest to this estimate:
+The idea is pretty simple. We first construct an estimate, $\widehat{\zeta}$, of the physical process using the available observations. We then find the computer model that is closest to this estimate:
 
 $$
 \widehat{\boldsymbol{\theta}}_{L_2}
@@ -337,9 +321,7 @@ $$
 y^s(\cdot,\boldsymbol{\theta})\|_{L_2(\Omega)}^2.
 $$
 
-The authors show that this estimator is $L_2$-consistent under suitable assumptions.
-
-They also establish convergence rates that depend on the smoothness of the functions involved and how well the experimental design covers the input space.
+The authors show that this estimator is $L_2$-consistent under suitable assumptions. They also establish convergence rates that depend on the smoothness of the functions involved and how well the experimental design covers the input space.
 
 For instance, under the conditions considered in the paper, a kernel with $2k$ continuous derivatives gives a calibration error of order
 
@@ -357,15 +339,11 @@ These results establish a nice connection between function approximation and par
 
 ## 4. What happens when our observations are noisy?
 
-So far, we have assumed that the physical process can be observed without measurement noise.
-
-Of course, this is rarely the case in practice.
+So far, we have assumed that the physical process can be observed without measurement noise. Of course, this is rarely the case in practice.
 
 In their paper, [Efficient calibration for imperfect computer models](https://arxiv.org/abs/1507.07280), published in the *Annals of Statistics* in 2015, Tuo and Wu investigate the statistical properties of $L_2$ calibration when the physical observations are noisy.
 
-Their proposed procedure still consists of two steps.
-
-First, estimate the physical process using kernel ridge regression:
+Their proposed procedure still consists of two steps. First, estimate the physical process using kernel ridge regression:
 
 $$
 \widehat{\zeta}
@@ -399,9 +377,7 @@ Here, $\widehat{y}^s$ represents a surrogate for the computer model if the compu
 
 ### 4.1 An interesting asymptotic result
 
-One might expect that since $\widehat{\zeta}$ is a nonparametric estimator, the calibration estimator would also converge at a nonparametric rate.
-
-This is not what happens.
+One might expect that since $\widehat{\zeta}$ is a nonparametric estimator, the calibration estimator would also converge at a nonparametric rate. This is not what happens!
 
 Under appropriate assumptions on the physical process, experimental design, computer model, and regularization parameter, Tuo and Wu show that
 
@@ -460,23 +436,17 @@ $$
 
 The expectations here are taken with respect to the uniform distribution on $\Omega$.
 
-In other words, we can estimate the calibration parameter at the usual parametric rate of $n^{-1/2}$, even though we are estimating the physical process nonparametrically.
-
-Why is this possible?
+In other words, we can estimate the calibration parameter at the usual parametric rate of $n^{-1/2}$, even though we are estimating the physical process nonparametrically. **Why is this possible?**
 
 The calibration parameter does not require us to estimate every feature of the physical process equally well. Rather, it depends on certain integrated quantities involving the physical process and the derivatives of the computer model.
 
-In particular, quantities of the form
-
-$$
+In particular, quantities of the form $
 \int_\Omega
 \widehat{\zeta}(\mathbf{x})
 \frac{\partial y^s(\mathbf{x},\boldsymbol{\theta})}
 {\partial\boldsymbol{\theta}}
 d\mathbf{x}
-$$
-
-play an important role.
+$ play an important role.
 
 Estimating these integrated quantities can be considerably easier than estimating the entire function.
 
