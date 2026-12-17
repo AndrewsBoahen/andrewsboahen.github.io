@@ -707,17 +707,11 @@ $$
 \theta_{L_2}.
 $$
 
-We have recovered exactly the same parameter we obtained earlier by minimizing the $L_2$ distance.
-
-This is a beautiful connection.
-
-Instead of explicitly minimizing the $L_2$ distance, we can use a property that the discrepancy function must satisfy at the $L_2$ calibration parameter.
+We have recovered exactly the same parameter we obtained earlier by minimizing the $L_2$ distance. This is a beautiful connection! Instead of explicitly minimizing the $L_2$ distance, we can use a property that the discrepancy function must satisfy at the $L_2$ calibration parameter.
 
 ### 6.2 How do we incorporate this into a Gaussian process?
 
-Suppose $K$ is a covariance kernel that we would ordinarily use to model the discrepancy function.
-
-Let
+Suppose $K$ is a covariance kernel that we would ordinarily use to model the discrepancy function. Let
 
 $$
 \mathbf{s}_{\boldsymbol{\theta}}(\mathbf{x})
@@ -726,9 +720,7 @@ $$
 {\partial\boldsymbol{\theta}}
 $$
 
-denote the sensitivity functions.
-
-We can construct a modified kernel of the form
+denote the sensitivity functions. We can construct a modified kernel of the form
 
 $$
 K_{\boldsymbol{\theta}}^\perp
@@ -780,33 +772,23 @@ d\mathbf{x}
 \mathbf{0}
 $$
 
-almost surely.
-
-This is the idea behind the orthogonal discrepancy GP construction in Plumlee (2017).
-
-Essentially, we restrict the discrepancy function from explaining variations along the directions controlled by the calibration parameters.
+almost surely. This is the idea behind the orthogonal discrepancy GP construction in Plumlee (2017). Essentially, we restrict the discrepancy function from explaining variations along the directions controlled by the calibration parameters.
 
 Tuo (2019) incorporates a related orthogonality idea through projected kernels. Under suitable assumptions, the paper establishes consistency and asymptotic normality for the appropriate projected kernel calibration estimator, with the same semiparametric efficiency bound as the two-step $L_2$ calibration estimator.
 
 What makes this particularly appealing is that we can retain a one-step calibration framework while recovering the desirable theoretical properties of $L_2$ calibration.
 
-For nonlinear computer models, however, the orthogonality condition alone does not necessarily guarantee that we have found the global $L_2$ minimizer. It is a first-order condition and may also be satisfied at other stationary points of the $L_2$ objective.
+<!--For nonlinear computer models, however, the orthogonality condition alone does not necessarily guarantee that we have found the global $L_2$ minimizer. It is a first-order condition and may also be satisfied at other stationary points of the $L_2$ objective.
 
-This is one reason the additional assumptions in the theoretical results are important.
+This is one reason the additional assumptions in the theoretical results are important.-->
 
 ### 6.3 Other interesting developments
 
 The idea of using projections and orthogonality to address the identifiability problem in computer model calibration appears in several interesting papers.
 
-In [Bayesian calibration of inexact computer models](https://doi.org/10.1080/01621459.2016.1211016), Plumlee (2017) constructs a Gaussian process prior for the discrepancy function that is orthogonal to the gradient of the computer model with respect to the calibration parameters.
+In [Bayesian calibration of inexact computer models](https://doi.org/10.1080/01621459.2016.1211016), Plumlee (2017) constructs a Gaussian process prior for the discrepancy function that is orthogonal to the gradient of the computer model with respect to the calibration parameters. Tuo (2019) explores a related idea through projected kernels and studies the asymptotic properties of the resulting calibration estimator. Another interesting contribution is the work of [Xie and Xu (2021)](https://doi.org/10.1080/01621459.2020.1753519) on Bayesian projected calibration. Rather than directly modifying the discrepancy kernel, they construct a Bayesian approach to inference on the $L_2$ projection parameter.
 
-Tuo (2019) explores a related idea through projected kernels and studies the asymptotic properties of the resulting calibration estimator.
-
-Another interesting contribution is the work of [Xie and Xu (2021)](https://doi.org/10.1080/01621459.2020.1753519) on Bayesian projected calibration. Rather than directly modifying the discrepancy kernel, they construct a Bayesian approach to inference on the $L_2$ projection parameter.
-
-Although these methods approach the problem differently, they share a common motivation: we would like to account for the imperfections in our computer models while maintaining a meaningful interpretation of the calibration parameters.
-
-Some of these ideas have also influenced how I think about identifiability in non-additive calibration models.
+Although these methods approach the problem differently, they share a common motivation: we would like to account for the imperfections in our computer models while maintaining a meaningful interpretation of the calibration parameters. 
 
 ## 7. Putting the results together
 
@@ -862,43 +844,23 @@ However, the more general formulation allows us to model nonlinear relationships
 
 An interesting paper in this direction is [Deep Gaussian processes for calibration of computer models](https://doi.org/10.1214/21-BA1293) by Marmin and Filippone (2022). I also recommend reading the discussions accompanying the paper, as they raise several interesting questions about identifiability, prediction, and the interpretation of calibration parameters in more flexible calibration models.
 
-This is one of the directions I have been exploring in my research.
+This is one of the directions I have been exploring in my research. Such a formulation provides additional flexibility in modeling the relationship between the computer model and the physical process. However, this flexibility also brings us back to the same fundamental questions we have discussed throughout this post.
 
-Such a formulation provides additional flexibility in modeling the relationship between the computer model and the physical process. However, this flexibility also brings us back to the same fundamental questions we have discussed throughout this post.
+What should the calibration parameter represent? Can we construct a method that consistently estimates this parameter? What happens to our predictive performance when we impose restrictions to achieve identifiability? And how should we collect additional computer model evaluations and physical observations if we care about both calibration and prediction?
 
-What should the calibration parameter represent?
+The last question is particularly interesting to me. Most of the theoretical results we have discussed assume that we are given a set of observations and are interested in what happens as the number of observations increases. In practice, however, collecting these observations can be expensive. We may have a limited budget and need to decide not only where to collect the next observation but also whether it should be a physical observation or a computer model evaluation. This introduces another interesting problem: **active learning** for computer model calibration.
 
-Can we construct a method that consistently estimates this parameter?
+A location that is useful for improving our prediction of the physical process may not necessarily be the most useful location for learning about the calibration parameters. Understanding this trade-off, particularly in non-additive calibration models, is one of the problems I have been working on.
 
-What happens to our predictive performance when we impose restrictions to achieve identifiability?
-
-And how should we collect additional computer model evaluations and physical observations if we care about both calibration and prediction?
-
-The last question is particularly interesting to me. Most of the theoretical results we have discussed assume that we are given a set of observations and are interested in what happens as the number of observations increases.
-
-In practice, however, collecting these observations can be expensive. We may have a limited budget and need to decide not only where to collect the next observation but also whether it should be a physical observation or a computer model evaluation.
-
-This introduces another interesting problem: active learning for computer model calibration.
-
-A location that is useful for improving our prediction of the physical process may not necessarily be the most useful location for learning about the calibration parameters.
-
-Understanding this trade-off, particularly in non-additive calibration models, is one of the problems I have been working on.
-
-I also find it interesting how seemingly different mathematical tools come together in addressing these problems. Gaussian processes, functional analysis, approximation theory, optimization, and asymptotic statistics all have a role to play.
+I also find it interesting how seemingly different mathematical tools come together in addressing these problems: Gaussian processes, functional analysis, approximation theory, optimization, and asymptotic statistics all have a role to play.
 
 I hope to share more of my work on some of these questions in subsequent posts!
 
 ## 9. Final thoughts
 
-Going back to our falling ball example, we now have a better understanding of why collecting more observations may not necessarily help us recover the actual acceleration due to gravity.
+Going back to our falling ball example, we now have a better understanding of why collecting more observations may not necessarily help us recover the actual acceleration due to gravity. The $L_2$ calibration parameter gives us the value of $g$ that makes our imperfect computer model the best approximation to the physical process under a particular criterion. This value need not be the actual gravitational acceleration. If recovering the physical parameter itself is important, we may need additional scientific knowledge about the missing physics. This is discussed quite nicely by [Brynjarsdóttir and O'Hagan (2014)](https://doi.org/10.1088/0266-5611/30/11/114007).
 
-The $L_2$ calibration parameter gives us the value of $g$ that makes our imperfect computer model the best approximation to the physical process under a particular criterion. This value need not be the actual gravitational acceleration.
-
-If recovering the physical parameter itself is important, we may need additional scientific knowledge about the missing physics. This is discussed quite nicely by [Brynjarsdóttir and O'Hagan (2014)](https://doi.org/10.1088/0266-5611/30/11/114007).
-
-For me, one of the biggest lessons from these papers is that before worrying about how well an estimator performs, it is worth spending some time thinking about what we actually want it to estimate.
-
-Sometimes, defining the right target is just as interesting as developing the method for estimating it.
+For me, one of the biggest lessons from these papers is that **before worrying about how well an estimator performs, it is worth spending some time thinking about what we actually want it to estimate**. Sometimes, defining the right target is just as interesting as developing the method for estimating it.
 
 Thanks for reading!
 
