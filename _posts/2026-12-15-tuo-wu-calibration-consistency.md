@@ -628,15 +628,9 @@ Of course, if we are interested in learning something about the physical system 
 
 ## 6. What if we restrict what the discrepancy function can learn?
 
-Recall that the identifiability problem arises because the discrepancy function can compensate for changes in the calibration parameter.
+Recall that the identifiability problem arises because the discrepancy function can compensate for changes in the calibration parameter. What if we prevent the discrepancy function from doing that? This is the idea behind **orthogonal Gaussian processes** and **projected kernel calibration**.
 
-What if we prevent the discrepancy function from doing that?
-
-This is the idea behind orthogonal Gaussian processes and projected kernel calibration.
-
-In [Adjustments to computer models via projected kernel calibration](https://arxiv.org/abs/1705.03422), Tuo (2019) develops a calibration approach that modifies the discrepancy kernel to achieve the desirable statistical properties of $L_2$ calibration.
-
-The approach is closely related to the orthogonal GP calibration method introduced by [Plumlee (2017)](https://doi.org/10.1080/01621459.2016.1211016).
+In [Adjustments to computer models via projected kernel calibration](https://arxiv.org/abs/1705.03422), Tuo (2019) develops a calibration approach that modifies the discrepancy kernel to achieve the desirable statistical properties of $L_2$ calibration. The approach is closely related to the orthogonal GP calibration method introduced by [Plumlee (2017)](https://doi.org/10.1080/01621459.2016.1211016).
 
 To understand the idea, let us return to the definition of our $L_2$ calibration parameter:
 
@@ -665,9 +659,7 @@ $$
 
 Notice what this expression is telling us.
 
-At the $L_2$ calibration parameter, the discrepancy function is orthogonal to the derivatives of the computer model with respect to the calibration parameters.
-
-These derivatives describe how the computer model changes when we vary its calibration parameters. They are often referred to as sensitivity functions.
+At the $L_2$ calibration parameter, the discrepancy function is orthogonal to the derivatives of the computer model with respect to the calibration parameters. These derivatives describe how the computer model changes when we vary its calibration parameters. They are often referred to as sensitivity functions.
 
 ### 6.1 Returning to our straight-line example
 
