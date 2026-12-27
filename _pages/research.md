@@ -7,9 +7,9 @@ author_profile: true
 
 
 ## Research Overview
-
+<!--
 <style>
-<-- #abr{--ink:#16354a;--sea:#006d99;--blue:#00a0d1;color:var(--ink);font:17px/1.6 system-ui,sans-serif;background:white;padding:clamp(12px,3%,32px);max-width:950px;margin:auto}
+ #abr{--ink:#16354a;--sea:#006d99;--blue:#00a0d1;color:var(--ink);font:17px/1.6 system-ui,sans-serif;background:white;padding:clamp(12px,3%,32px);max-width:950px;margin:auto}
 #abr *{box-sizing:border-box}
 #abr h1,#abr h2,#abr h3{color:inherit;font-family:Georgia,serif;font-weight:normal;line-height:1.15;letter-spacing:-.025em;border:0;padding:0;margin:10px 0 16px}
 #abr h1{font-size:clamp(36px,5vw,54px)}
