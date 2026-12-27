@@ -1,7 +1,7 @@
 ---
 layout: single
 title: false
-permalink: /research/
+permalink: /research_old/
 author_profile: true
 ---
 
