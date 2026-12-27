@@ -1,44 +1,14 @@
 ---
-layout: single
-title: false
+title: "Research"
 permalink: /research/
 author_profile: true
+# Keep your existing front matter if it differs (layout, sidebar settings).
+# The page supplies its own <h1>; if your layout also prints the title,
+# remove the <h1> below or set the layout to one that doesn't.
 ---
-
-
-## Research Overview
-<!--
-<style>
- #abr{--ink:#16354a;--sea:#006d99;--blue:#00a0d1;color:var(--ink);font:17px/1.6 system-ui,sans-serif;background:white;padding:clamp(12px,3%,32px);max-width:950px;margin:auto}
-#abr *{box-sizing:border-box}
-#abr h1,#abr h2,#abr h3{color:inherit;font-family:Georgia,serif;font-weight:normal;line-height:1.15;letter-spacing:-.025em;border:0;padding:0;margin:10px 0 16px}
-#abr h1{font-size:clamp(36px,5vw,54px)}
-#abr h2{font-size:30px}
-#abr h3{font-size:23px}
-#abr p{margin:0 0 16px;font-size:inherit}
-#abr small{font:bold 12px system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--sea)}
-#abr a{color:var(--sea);font-weight:600;text-underline-offset:4px}
-#abr h2{color:var(--sea)}
-#abr h1:after{content:"";display:block;width:64px;height:4px;background:var(--blue);margin-top:16px}
-#abr section{border-top:1px solid #cbdfea;margin-top:30px;padding-top:24px}
-#abr figure[hidden]{display:none}#abr figure{display:block;background:#f2f9fd;border-radius:14px;padding:5%;margin:22px 0;width:100%;font-size:15px}
-#abr svg{display:block;width:100%;height:auto;margin:10px 0}
-#abr .controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-#abr button{background:#006d99;color:white;border:0;border-radius:6px;padding:10px 14px;cursor:pointer;font:600 14px system-ui}
-#abr button:disabled{opacity:.65;cursor:default}
-#abr input{width:100%;accent-color:var(--blue);margin:12px 0;cursor:pointer;padding:0}
-#abr output{display:inline;font:600 16px system-ui;color:#006d99}
-#abr details{border-bottom:1px solid #d7e5ef;padding:14px 0}
-#abr summary{cursor:pointer;font-weight:600;color:var(--sea)}
-#abr details p{margin:12px 0 0}
-#abr .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:24px}
-#abr .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:12px 0}
-#abr canvas{display:block;width:100%;height:270px;background:white;border-radius:8px}
-#abr canvas[data-rd=canvas-map]{cursor:crosshair}
-#abr figure label{display:flex;justify-content:space-between;gap:10px}
-</style>
+<link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
 <div id="abr">
-<h1>Research</h1> -->
+<h1>Research</h1>
 <p>I develop statistical methods for learning from computer simulations and experimental data. Two questions guide much of my work. How much confidence can we place in a model’s predictions? And when collecting data is expensive, what should we measure next?</p>
 <section>
 <h2>Computer experiments and surrogate modeling</h2>
