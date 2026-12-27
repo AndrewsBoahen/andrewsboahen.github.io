@@ -2,10 +2,8 @@
 title: "Research"
 permalink: /research/
 author_profile: true
-# Keep your existing front matter if it differs (layout, sidebar settings).
-# The page supplies its own <h1>; if your layout also prints the title,
-# remove the <h1> below or set the layout to one that doesn't.
 ---
+
 <style>
 #abr{--ink:#16354a;--sea:#006d99;--blue:#00a0d1;color:var(--ink);font:17px/1.6 system-ui,sans-serif;background:white;padding:clamp(12px,3%,32px);max-width:950px;margin:auto}
 #abr *{box-sizing:border-box}
