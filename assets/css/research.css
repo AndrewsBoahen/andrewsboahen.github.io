@@ -22,6 +22,7 @@
 #abr input{width:100%;accent-color:var(--blue);margin:12px 0;cursor:pointer;padding:0}
 #abr output{display:inline;font:600 16px system-ui;color:#006d99}
 #abr details{border-bottom:1px solid #d7e5ef;padding:14px 0}
+#abr section>details:last-child{border-bottom:0}
 #abr summary{cursor:pointer;font-weight:600;color:var(--black)}
 #abr details p{margin:12px 0 0}
 #abr .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:24px}
