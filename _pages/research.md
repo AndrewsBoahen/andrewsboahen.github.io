@@ -1,14 +1,10 @@
 ---
-title: "Research"
+title: "Research Overview"
 permalink: /research/
 author_profile: true
-# Keep your existing front matter if it differs (layout, sidebar settings).
-# The page supplies its own <h1>; if your layout also prints the title,
-# remove the <h1> below or set the layout to one that doesn't.
 ---
 <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
 <div id="abr">
-<h1>Research</h1>
 <p>I develop statistical methods for learning from computer simulations and experimental data. Two questions guide much of my work. How much confidence can we place in a model’s predictions? And when collecting data is expensive, what should we measure next?</p>
 <section>
 <h2>Computer experiments and surrogate modeling</h2>
