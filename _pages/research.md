@@ -54,8 +54,7 @@ author_profile: true
 </figure>
 <p>Try the best fit. The line still falls below the curve in some places and above it in others. That remaining gap illustrates what statisticians call <em>model discrepancy</em>.</p>
 <details><summary>The mathematics behind the example</summary>
-<p>In this illustration, $\varphi(x) = 4x + x sin(5x)$ and $f(x, \theta) = \theta x$ on $\Omega=[0, 1].$ The $L_2$ calibration parameter $\theta_{L_2}$ minimizes $$\| \varphi(x) - f(x, \theta)\|_{L_2}.$$ Differentiating gives $$\theta^* = \int_{\Omega} x\varphi(x) dx / \int_{\Omega} x² dx \approx 3.565.$$ The residual is orthogonal to the simulator's gradient x.</p>
-<p>The demo illustrates the calibration target with a known response. In practice, we observe noisy measurements at a limited number of locations.</p></details>
+<p>In this illustration, $\varphi(x) = 4x + x sin(5x)$ and $f(x, \theta) = \theta x$ on $\Omega=[0, 1].$ The $L_2$ calibration parameter $\theta_{L_2}$ minimizes $$\| \varphi(x) - f(x, \theta)\|_{L_2}.$$ Differentiating gives $$\theta^* = \int_{\Omega} x\varphi(x) dx / \int_{\Omega} x² dx \approx 3.565.$$ The residual is orthogonal to the simulator's gradient x. The demo illustrates the calibration target with a known response. In practice, we observe noisy measurements at a limited number of locations.</p></details>
 </section>
 <section><h2>Statistical inference and machine learning</h2>
 <p>What can we learn from patterns in high-dimensional data? I’ve explored this question in two settings, from detecting events in climate simulations to studying connections between brain regions.</p>
