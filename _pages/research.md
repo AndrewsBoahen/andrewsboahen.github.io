@@ -5,7 +5,11 @@ author_profile: true
 ---
 <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
 <div id="abr">
-<p>I develop statistical methods for learning from computer simulations and experimental data. Two questions guide much of my work. How much confidence can we place in a model’s predictions? And when collecting data is expensive, what should we measure next?</p>
+
+my research spans the topics of ***computer model calibration and discrepancy modeling, surrogate modeling, Gaussian and deep Gaussian processes, uncertainty quantification, sequential and optimal design, and Bayesian optimization***, with applications in computer experiments, engineering sciences, and mission-critical physical systems.
+ 
+ I specifically develop statistical methods for learning from computer simulations and experimental data. Two questions guide much of my work. How much confidence can we place in a model’s predictions? And when collecting data is expensive, where, and what type of data, should we acquire next?
+ 
 <section>
 <h2>Computer experiments and surrogate modeling</h2>
 <p>Suppose you’re designing a water rocket. More water gives it more to push out, but leaves less compressed air to do the pushing. If each launch took a day to set up, which settings would you try first?</p>
