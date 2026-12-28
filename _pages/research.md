@@ -7,7 +7,7 @@ author_profile: true
 <div id="abr">
 <p> My research spans the topics of <strong><em>computer model calibration, surrogate modeling, Gaussian and deep Gaussian processes, uncertainty quantification, sequential and optimal design, and Bayesian optimization,</em></strong> with applications in computer experiments, engineering sciences, and mission-critical physical systems.</p>
  
-<p> I specifically develop statistical methods for learning from computer simulations and experimental data. Two questions guide much of my work. How much confidence can we place in a model’s predictions? And when collecting data is expensive, where, and what type of data, should we acquire next?</p>
+<p> I specifically develop statistical methods for <strong>learning from computer simulations and experimental data.</strong> Two questions guide much of my work. How much <strong>confidence</strong> can we place in a model’s predictions? And when collecting data is expensive, <strong>where, and what type of data, should we acquire next?</strong></p>
  
 <section>
 <h2>Computer experiments and surrogate modeling</h2>
