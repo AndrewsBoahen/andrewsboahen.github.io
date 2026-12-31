@@ -9,7 +9,7 @@ author_profile: true
 <div id="abt">
 <h2 class="page-title">Teaching</h2>
 <blockquote class="quote">“...et ainsi que la diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous conduisons nos pensées par diverses voies, et ne considérons pas les mêmes choses. Car ce n'est pas assez d'avoir l'esprit bon, mais le principal est de l'appliquer bien.”<cite>René Descartes</cite></blockquote>
-<h2>Teaching philosophy</h2>
+<h2 class="page-title">Teaching philosophy</h2>
 <div id="philosophy">
 <p>I teach statistics by building intuition first and introducing formalism second. I often pause in the middle of a problem and ask, <strong>“What should the next step be, and why?”</strong> The answer tells me how students are thinking and where we might need to slow down.</p>
 <p>When a student makes a mistake, I want to understand the reasoning behind it. A wrong answer can give us a useful place to start. We can retrace the argument together and find the step where a different choice would change the result.</p>
@@ -17,7 +17,7 @@ author_profile: true
 </div>
 <a id="philosophy-download" download="Andrews-Boahen-Teaching-Philosophy.txt" href="#" hidden>Download teaching philosophy (.txt)</a>
 <div class="stats"><span><b>12</b>Distinct courses</span><span><b>2</b>Universities</span><span><b>3</b>Teaching roles</span></div>
-<h2>Teaching experience</h2>
+<h2 class="page-title">Teaching experience</h2>
 <p class="meta">Select a course to see the term, enrollment and my responsibilities.</p>
 <h2>Michigan State University</h2>
 <details open class="featured"><summary><strong>STT 200: Statistical Methods</strong><em>Instructor</em></summary>
@@ -36,7 +36,7 @@ author_profile: true
 <div class="info"><p class="meta">Spring 2026 · About 12 students · Instructor: <a href="https://shrijitabhattacharya.github.io">Dr. Shrijita Bhattacharya</a></p><p>Second-semester graduate course covering advanced theoretical statistics, decision theory, point and interval estimation, and hypothesis testing.</p><p><strong>Responsibilities:</strong> Graded weekly problem sets and provided feedback to graduate students preparing for the qualifying exams.</p></div></details>
 <details><summary><strong>STT 843: Multivariate Analysis</strong><em>Grader</em></summary>
 <div class="info"><p class="meta">Spring 2026 · About 10 students · Instructor: <a href="https://sites.google.com/view/guanquncaowebpage">Dr. Guanqun Cao</a></p><p>Second-semester graduate course covering the multivariate normal distribution, tests of hypotheses on means, multivariate analysis of variance, discriminant analysis, principal components, and factor analysis.</p><p><strong>Responsibilities:</strong> Graded and drafted solutions to weekly problem sets, and provided feedback to enrolled students.</p></div></details>
-<h2>University of Ghana</h2>
+<h2 class="page-title">University of Ghana</h2>
 <details><summary><strong>STAT 608: Biostatistical Processes</strong><em>Teaching Assistant</em></summary>
 <div class="info"><p class="meta">Spring 2020 · About 15 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Graduate course covering various modelling techniques and their applicability to data, mainly in biology and medicine. Topics include deterministic and stochastic models of population change; the concept and structure of life tables; competing risks of illness and death; and survival and life expectancy of populations at risk.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; graded exams and homework.</p></div></details>
 <details><summary><strong>STAT 446: Multivariate Methods</strong><em>Teaching Assistant</em></summary>
@@ -47,7 +47,7 @@ author_profile: true
 <div class="info"><p class="meta">Fall 2019 · About 20 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Undergraduate course introducing survival analysis and its real-life applications. The course covered topics such as survival distribution functions, force of mortality, hazard rates, and parametric and non-parametric methods to estimate survival probabilities.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homework.</p></div></details>
 <details><summary><strong>STAT 451: Introduction to Stochastic Processes</strong><em>Teaching Assistant</em></summary>
 <div class="info"><p class="meta">Fall 2019 · About 20 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Undergraduate course covering discrete and continuous time processes, Markov chains, random walks, birth and death processes, random trees, and Galton–Watson processes.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homework.</p></div></details>
-<h2>Mentoring and instructional leadership</h2>
+<h2 class="page-title">Mentoring and instructional leadership</h2>
 <div class="mentors">
 <p><strong>Graduate Student Instructional Leader</strong><br>Michigan State University · 2025–2026</p>
 <p><strong>Graduate Student Mentor</strong><br>Michigan State University · 2023–2025</p>
