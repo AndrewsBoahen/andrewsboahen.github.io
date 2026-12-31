@@ -9,7 +9,7 @@ redirect_from:
 # Text for the blue profile band at the top of the page (see _layouts/home.html).
 # Location, email and profile links come from `author:` in _config.yml.
 hero:
-  photo: "boahenan_new.png"   # file in /images; leave out to use author.avatar
+  photo:    # file in /images; leave out to use author.avatar
   badge: "On the 2026–27 job market"
   role: "Doctoral Candidate · Statistics & Probability, Michigan State University"
   tagline: "I develop methods for statistical learning, adaptive experimental design and uncertainty quantification for complex systems."
@@ -27,23 +27,23 @@ hero:
 <section aria-labelledby="interests-heading">
 <h2 id="interests-heading">Research interests</h2>
 <div class="home__cards">
-<div class="home__card"><h3>Surrogate modeling &amp; uncertainty quantification</h3><p>Gaussian and deep Gaussian process surrogates that quantify uncertainty in the predictions of expensive simulators.</p></div>
-<div class="home__card"><h3>Computer model calibration</h3><p>Estimating simulator parameters from physical data while accounting for model discrepancy.</p></div>
-<div class="home__card"><h3>Active learning &amp; experimental design</h3><p>Choosing the next simulation or experiment when data are expensive to collect.</p></div>
+<div class="home__card"><h3>Surrogate Modeling &amp; Uncertainty Quantification</h3><p>Gaussian and deep Gaussian process surrogates that quantify uncertainty in the predictions of expensive simulators.</p></div>
+<div class="home__card"><h3>Computer Experiments & Calibration</h3><p>Estimating simulator parameters from physical data while accounting for model discrepancy.</p></div>
+<div class="home__card"><h3>Active Learning &amp; Experimental Design</h3><p>Choosing the next simulation or experiment when data are expensive to collect.</p></div>
 </div>
 </section>
 <section aria-labelledby="education-heading">
 <h2 id="education-heading">Education</h2>
 <div class="home__cards home__cards--4">
-<div class="home__card"><h3>Ph.D., Statistics</h3><p>Michigan State University</p><p class="home__where">Expected May 2027</p></div>
-<div class="home__card"><h3>M.S., Statistics</h3><p>Michigan State University</p><p class="home__where">2026</p></div>
-<div class="home__card"><h3>M.Sc., Mathematical Sciences</h3><p>AIMS-Ghana</p><p class="home__where">With distinction</p></div>
-<div class="home__card"><h3>B.Sc., Actuarial Science</h3><p>University of Ghana</p><p class="home__where">First-class honours</p></div>
+<div class="home__card"><h3>Ph.D. Statistics</h3><p>Michigan State University, 2027</p></div>
+<div class="home__card"><h3>M.S., Statistics</h3><p>Michigan State University, 2026</p></div>
+<div class="home__card"><h3>M.Sc., Mathematical Sciences</h3><p>AIMS-Ghana, 2021</p></p></div>
+<div class="home__card"><h3>B.Sc., Actuarial Science</h3><p>University of Ghana, 2019</p></div>
 </div>
 </section>
 </div>
 <aside class="home__aside" aria-labelledby="news-heading">
-<h2 id="news-heading">News</h2>
+<h2 id="news-heading">Latest News</h2>
 <ul class="home__news">
 <li><time>Aug 2026</time>Delighted by the invitation to present my work on <strong><em>computer model calibration</em></strong> at <a href="https://conferences.lbl.gov/event/2526/page/331-participate-in-isnet-12">ISNET-12</a>, hosted by <a href="https://www.lbl.gov/">Lawrence Berkeley National Lab</a>.</li>
 <li><time>May 2026</time>Happy to announce that I have been awarded the M.Sc. in Statistics from <a href="https://msu.edu">MSU</a>, en route to my Ph.D.!</li>
