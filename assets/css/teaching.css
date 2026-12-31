@@ -1,0 +1,42 @@
+/*
+ * teaching.css: styles for the Teaching page (_pages/teaching.md).
+ * Every rule is scoped to #abt, the page's wrapper, so nothing affects other pages.
+ * The wrapper has no padding, width cap or centring of its own, so the text
+ * starts at the theme's column edge, as on the Research page.
+ */
+#abt{--ink:#18364a;--blue:#006d99;--bright:#00a0d1;font:16px/1.6 system-ui,sans-serif;color:var(--ink);background:white;padding:0;max-width:none;margin:0}
+#abt h1,#abt h2,#abt h3{font-family:Georgia,serif;font-weight:400;line-height:1.2;border:0;padding:0;margin:0 0 14px;letter-spacing:-.02em;color:inherit}
+#abt h1{font-size:clamp(38px,5vw,52px)}
+#abt h1:after{content:"";display:block;width:64px;height:4px;background:var(--bright);margin-top:14px}
+#abt h2{color:var(--blue);font-size:29px;margin-top:32px}
+#abt h3{font-size:22px;margin-top:25px}
+#abt p{margin:0 0 12px;font-size:inherit}
+#abt a{color:var(--blue);text-underline-offset:3px}
+
+/* At-a-glance numbers */
+#abt .stats{display:grid;grid-template-columns:repeat(3,1fr);background:#f0f8fd;text-align:center;padding:18px 0;margin:26px 0;border-radius:12px;font-size:14px}
+#abt .stats span+span{border-left:1px solid #bddcea}
+#abt .stats b{display:block;font:36px Georgia,serif;color:var(--blue)}
+
+/* Course list: each course is a <details> row that opens to show its details */
+#abt details{border-bottom:1px solid #d1e1eb;padding:0}
+#abt summary{display:grid;grid-template-columns:1fr auto 18px;align-items:center;gap:10px;padding:15px 4px;cursor:pointer;list-style:none}
+#abt summary::-webkit-details-marker{display:none}
+#abt summary:after{content:"+";color:var(--blue);font-size:22px}
+#abt details[open]>summary:after{content:"−"}
+#abt summary:hover,#abt summary:focus-visible{background:#eff9ff}
+#abt summary strong{font-weight:600}
+#abt summary em{font:600 14px system-ui,sans-serif;color:var(--blue)}
+#abt .info{padding:0 8px 8px;font-size:15px}
+#abt .featured{border-left:4px solid var(--bright);background:#f3faff;padding:0 12px}
+#abt .meta{font-size:14px;color:#405d70}
+
+/* Mentoring list */
+#abt .mentors{border-left:3px solid var(--bright);padding-left:18px}
+
+@media(max-width:620px){
+  #abt summary{grid-template-columns:1fr 18px;gap:3px}
+  #abt summary em{grid-column:1}
+  #abt summary:after{grid-row:1/3;grid-column:2}
+  #abt .stats{font-size:12px}
+}
