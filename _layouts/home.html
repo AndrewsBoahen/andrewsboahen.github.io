@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{% comment %}
+  home.html: layout for the About page (_pages/about.md).
+
+  A full-width blue profile band (photo, name, role, tagline, links) sits under
+  the site header, followed by the page content in the theme's normal column.
+  The band's text and photo come from the page's front matter (`hero:`); the
+  photo falls back to `author.avatar`, and location and profile links come from
+  `author:` in _config.yml, so nothing needs editing here. Styles live in assets/css/home.css.
+{% endcomment %}
+{% include base_path %}
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+
+<section class="home-hero" aria-labelledby="home-hero-name">
+  <div class="home-hero__inner">
+    <figure class="home-hero__portrait">
+      {% assign hero_photo = page.hero.photo | default: site.author.avatar %}
+      <img src="{{ hero_photo | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="220" height="220">
+      {% if page.hero.badge %}<figcaption class="home-hero__badge">{{ page.hero.badge }}</figcaption>{% endif %}
+    </figure>
+
+    <div class="home-hero__text">
+      <h1 id="home-hero-name" class="home-hero__name">{{ site.author.name }}</h1>
+      {% if page.hero.role %}<p class="home-hero__role">{{ page.hero.role }}</p>{% endif %}
+      {% if site.author.location %}<p class="home-hero__location"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> {{ site.author.location }}</p>{% endif %}
+      {% if page.hero.tagline %}<p class="home-hero__tagline">{{ page.hero.tagline }}</p>{% endif %}
+
+      <nav class="home-hero__links" aria-label="Profiles and contact">
+        {% if page.hero.cv %}<a class="home-hero__link home-hero__link--primary" href="{{ page.hero.cv | relative_url }}"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> Download CV</a>{% endif %}
+        {% if site.author.googlescholar %}<a class="home-hero__link" href="{{ site.author.googlescholar }}"><i class="ai ai-google-scholar ai-fw" aria-hidden="true"></i> Google Scholar</a>{% endif %}
+        {% if site.author.orcid %}<a class="home-hero__link" href="{{ site.author.orcid }}"><i class="ai ai-orcid ai-fw" aria-hidden="true"></i> ORCID</a>{% endif %}
+        {% if site.author.github %}<a class="home-hero__link" href="https://github.com/{{ site.author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
+        {% if site.author.linkedin %}<a class="home-hero__link" href="https://www.linkedin.com/in/{{ site.author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a>{% endif %}
+        {% if site.author.email %}<a class="home-hero__link" href="mailto:{{ site.author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> {{ site.author.email }}</a>{% endif %}
+      </nav>
+    </div>
+  </div>
+</section>
+
+<main id="main" class="home" role="main">
+  <div class="home__content">
+    {{ content }}
+  </div>
+</main>
