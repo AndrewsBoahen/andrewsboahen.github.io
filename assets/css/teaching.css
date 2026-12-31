@@ -13,6 +13,13 @@
 #abt p{margin:0 0 12px;font-size:inherit}
 #abt a{color:var(--blue);text-underline-offset:3px}
 
+/* Page title: an <h2> sized like the other pages' headings, but in the text colour */
+#abt h2.page-title{color:var(--ink);margin-top:0}
+
+/* Quote box, matching the one on the About page */
+#abt blockquote.quote{margin:0 0 20px;padding:14px 18px;border:0;border-left:4px solid var(--bright);background:#f2f9fd;border-radius:0 10px 10px 0;font-style:italic;color:#405d70}
+#abt blockquote.quote cite{display:block;margin-top:6px;font-size:14px;font-style:normal}
+
 /* At-a-glance numbers */
 #abt .stats{display:grid;grid-template-columns:repeat(3,1fr);background:#f0f8fd;text-align:center;padding:18px 0;margin:26px 0;border-radius:12px;font-size:14px}
 #abt .stats span+span{border-left:1px solid #bddcea}
