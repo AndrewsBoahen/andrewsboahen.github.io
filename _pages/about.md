@@ -37,7 +37,7 @@ hero:
 <div class="home__cards home__cards--4">
 <div class="home__card"><h3>Ph.D. Statistics</h3><p>Michigan State University, 2027</p></div>
 <div class="home__card"><h3>M.S., Statistics</h3><p>Michigan State University, 2026</p></div>
-<div class="home__card"><h3>M.Sc., Mathematical Sciences</h3><p>AIMS-Ghana, 2021</p></p></div>
+<div class="home__card"><h3>M.Sc., Mathematical Sciences</h3><p>AIMS-Ghana, 2021</p></div>
 <div class="home__card"><h3>B.Sc., Actuarial Science</h3><p>University of Ghana, 2019</p></div>
 </div>
 </section>
