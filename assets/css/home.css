@@ -1,15 +1,16 @@
 /*
- * home.css: styles for the About page (layout: home).
- * Colours follow the Research and Teaching pages: sea #006d99, bright blue
- * #00a0d1, ink #16354a. Everything is scoped to .home-hero and .home so no
- * other page is affected.
+ * home.css: styles for the About page (layout: home) and the News page.
+ * One blue, #00a0d1 (--home-blue): the profile band and, below it, the links.
+ * Headings, dates and rules are ink or grey.
+ * Everything is scoped to .home-hero and .home so no other page is affected.
  */
 :root {
   --home-ink: #16354a;
-  --home-sea: #006d99;
-  --home-bright: #00a0d1;
+  --home-blue: #00a0d1;
   --home-pale: #f2f9fd;
-  --home-rule: #d1e1eb;
+  --home-rule: #dde2e6;
+  --home-line: #c9cfd4;   /* neutral accent rules (cards, quote) */
+  --home-soft: #f5f6f7;   /* neutral quote background */
   --home-muted: #405d70;
 }
 
@@ -21,7 +22,7 @@
     radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.16), transparent 45%),
     repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.06) 0 1px, transparent 1px 48px),
     repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.06) 0 1px, transparent 1px 48px),
-    linear-gradient(135deg, var(--home-sea) 0%, #0088bd 55%, var(--home-bright) 100%);
+    var(--home-blue);
 }
 /* Same width and side padding as the site header, so the band lines up with it. */
 .home-hero__inner {
@@ -53,7 +54,7 @@
   transform: translateX(-50%);
   white-space: nowrap;
   background: #ffffff;
-  color: var(--home-sea);
+  color: var(--home-blue);
   font: 700 12px/1 system-ui, sans-serif;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -99,7 +100,7 @@
   transition: background 0.15s;
 }
 .home-hero__link:hover, .home-hero__link:focus-visible { background: rgba(255, 255, 255, 0.26); }
-.home-hero__link--primary { background: #ffffff; color: var(--home-sea) !important; border-color: #ffffff; }
+.home-hero__link--primary { background: #ffffff; color: var(--home-blue) !important; border-color: #ffffff; }
 .home-hero__link--primary:hover, .home-hero__link--primary:focus-visible { background: var(--home-pale); }
 
 @media (max-width: 700px) {
@@ -120,17 +121,17 @@
   border: 0;
   font: 400 29px/1.2 Georgia, serif;
   letter-spacing: -0.02em;
-  color: var(--home-sea);
+  color: var(--home-ink);
 }
 .home section + section { margin-top: 40px; }
 .home h3 { margin: 0 0 4px; padding: 0; border: 0; font-size: 17px; font-weight: 600; color: var(--home-ink); }
-.home a { color: var(--home-sea); text-underline-offset: 3px; }
+.home a { color: var(--home-blue); text-underline-offset: 3px; }
 
 .home__quote {
   margin: 0 0 20px;
   padding: 14px 18px;
-  border-left: 4px solid var(--home-bright);
-  background: var(--home-pale);
+  border-left: 4px solid var(--home-line);
+  background: var(--home-soft);
   border-radius: 0 10px 10px 0;
   font-style: italic;
   color: var(--home-muted);
@@ -139,9 +140,8 @@
 
 /* Research interests and education: equal cards in a row */
 .home__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-.home__cards--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-@media (max-width: 640px) { .home__cards, .home__cards--4 { grid-template-columns: minmax(0, 1fr); } }
-.home__card { border-top: 3px solid var(--home-bright); padding-top: 12px; }
+@media (max-width: 640px) { .home__cards { grid-template-columns: minmax(0, 1fr); } }
+.home__card { border-top: 3px solid var(--home-line); padding-top: 12px; }
 .home__card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--home-muted); }
 .home__card .home__where { margin-top: 4px; font-size: 14px; }
 
@@ -149,4 +149,46 @@
 .home__news { list-style: none; margin: 0; padding: 0; }
 .home__news li { padding: 14px 0; border-bottom: 1px solid var(--home-rule); font-size: 15px; line-height: 1.55; }
 .home__news li:first-child { padding-top: 0; }
-.home__news time { display: block; margin-bottom: 4px; font: 700 12px system-ui, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--home-sea); }
+.home__news time { display: block; margin-bottom: 4px; font: 700 12px system-ui, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--home-ink); }
+
+/* "Read more" for news items longer than three lines (About page only).
+   assets/js/home.js adds the button only to items that overflow. */
+.home__news--clamp .home__news-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+.home__news--clamp .is-open .home__news-text { display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }
+.home__more {
+  margin-top: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: 600 13px system-ui, sans-serif;
+  color: var(--home-blue);
+}
+.home__more:hover, .home__more:focus-visible { text-decoration: underline; }
+.home__more::before { content: "▸ "; }
+.is-open .home__more::before { content: "▾ "; }
+
+/* "View all news" and "Back to home" */
+.home__all-news {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 18px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--home-line);
+  border-radius: 8px;
+  font: 600 14px system-ui, sans-serif;
+  text-decoration: none !important;
+}
+.home__all-news:hover, .home__all-news:focus-visible { background: var(--home-soft); }
+
+/* News page: year headings with a little space between groups */
+.home--news section + section { margin-top: 32px; }
+.home--news h2 { font-size: 24px; }
