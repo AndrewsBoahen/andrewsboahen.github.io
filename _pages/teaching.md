@@ -7,10 +7,8 @@ author_profile: true
 
 <link rel="stylesheet" href="{{ '/assets/css/teaching.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <div id="abt">
-<h2>Teaching</h2>
-  <!--{: .notice--success .large-quote}-->
-> "...et ainsi que la diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous
-conduisons nos pensées par diverses voies, et ne considérons pas les mêmes choses. Car ce n'est pas assez d'avoir l'esprit bon, mais le principal est de l'appliquer bien."~ *René Descartes* 
+<h2 class="page-title">Teaching</h2>
+<blockquote class="quote">“...et ainsi que la diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous conduisons nos pensées par diverses voies, et ne considérons pas les mêmes choses. Car ce n'est pas assez d'avoir l'esprit bon, mais le principal est de l'appliquer bien.”<cite>René Descartes</cite></blockquote>
 <h2>Teaching philosophy</h2>
 <div id="philosophy">
 <p>I teach statistics by building intuition first and introducing formalism second. I often pause in the middle of a problem and ask, <strong>“What should the next step be, and why?”</strong> The answer tells me how students are thinking and where we might need to slow down.</p>
