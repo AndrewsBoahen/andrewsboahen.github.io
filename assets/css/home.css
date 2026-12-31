@@ -1,0 +1,152 @@
+/*
+ * home.css: styles for the About page (layout: home).
+ * Colours follow the Research and Teaching pages: sea #006d99, bright blue
+ * #00a0d1, ink #16354a. Everything is scoped to .home-hero and .home so no
+ * other page is affected.
+ */
+:root {
+  --home-ink: #16354a;
+  --home-sea: #006d99;
+  --home-bright: #00a0d1;
+  --home-pale: #f2f9fd;
+  --home-rule: #d1e1eb;
+  --home-muted: #405d70;
+}
+
+/* ---------- Profile band ---------- */
+.home-hero {
+  position: relative;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.16), transparent 45%),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.06) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.06) 0 1px, transparent 1px 48px),
+    linear-gradient(135deg, var(--home-sea) 0%, #0088bd 55%, var(--home-bright) 100%);
+}
+/* Same width and side padding as the site header, so the band lines up with it. */
+.home-hero__inner {
+  box-sizing: border-box;
+  max-width: 925px;
+  margin: 0 auto;
+  padding: 56px 1em 60px;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+@media (min-width: 80em) { .home-hero__inner { max-width: 1280px; } }
+
+.home-hero__portrait { position: relative; flex: none; margin: 0; }
+.home-hero__portrait img {
+  display: block;
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  object-position: 50% 20%;   /* keep the face in the circle for portrait photos */
+  border-radius: 50%;
+  border: 5px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.14), 0 18px 40px rgba(10, 40, 60, 0.35);
+}
+.home-hero__badge {
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #ffffff;
+  color: var(--home-sea);
+  font: 700 12px/1 system-ui, sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgba(10, 40, 60, 0.25);
+}
+
+.home-hero__text { min-width: 0; }
+.home-hero__name {
+  margin: 0 0 10px;
+  font: 400 clamp(36px, 5vw, 54px)/1.08 Georgia, serif;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  border: 0;
+  padding: 0;
+}
+.home-hero__role { margin: 0 0 6px; font-size: 19px; font-weight: 600; color: #ffffff; }
+.home-hero__location { margin: 0 0 16px; font-size: 15px; color: rgba(255, 255, 255, 0.85); }
+.home-hero__tagline {
+  margin: 0 0 22px;
+  max-width: 620px;
+  padding-left: 14px;
+  border-left: 3px solid rgba(255, 255, 255, 0.6);
+  font-size: 17px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.home-hero__links { display: flex; flex-wrap: wrap; gap: 10px; }
+.home-hero__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff !important;
+  font: 600 14px system-ui, sans-serif;
+  text-decoration: none !important;
+  transition: background 0.15s;
+}
+.home-hero__link:hover, .home-hero__link:focus-visible { background: rgba(255, 255, 255, 0.26); }
+.home-hero__link--primary { background: #ffffff; color: var(--home-sea) !important; border-color: #ffffff; }
+.home-hero__link--primary:hover, .home-hero__link--primary:focus-visible { background: var(--home-pale); }
+
+@media (max-width: 700px) {
+  .home-hero__inner { flex-direction: column; text-align: center; gap: 30px; padding-top: 40px; }
+  .home-hero__portrait img { width: 170px; height: 170px; }
+  .home-hero__tagline { border-left: 0; padding-left: 0; margin-left: auto; margin-right: auto; }
+  .home-hero__links { justify-content: center; }
+}
+
+/* ---------- Page content ---------- */
+.home { color: var(--home-ink); }
+.home__columns { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 56px; margin-top: 8px; }
+@media (max-width: 900px) { .home__columns { grid-template-columns: minmax(0, 1fr); gap: 24px; } }
+
+.home h2 {
+  margin: 0 0 14px;
+  padding: 0;
+  border: 0;
+  font: 400 29px/1.2 Georgia, serif;
+  letter-spacing: -0.02em;
+  color: var(--home-sea);
+}
+.home section + section { margin-top: 40px; }
+.home h3 { margin: 0 0 4px; padding: 0; border: 0; font-size: 17px; font-weight: 600; color: var(--home-ink); }
+.home a { color: var(--home-sea); text-underline-offset: 3px; }
+
+.home__quote {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  border-left: 4px solid var(--home-bright);
+  background: var(--home-pale);
+  border-radius: 0 10px 10px 0;
+  font-style: italic;
+  color: var(--home-muted);
+}
+.home__quote cite { display: block; margin-top: 6px; font-size: 14px; font-style: normal; }
+
+/* Research interests and education: equal cards in a row */
+.home__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.home__cards--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 640px) { .home__cards, .home__cards--4 { grid-template-columns: minmax(0, 1fr); } }
+.home__card { border-top: 3px solid var(--home-bright); padding-top: 12px; }
+.home__card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--home-muted); }
+.home__card .home__where { margin-top: 4px; font-size: 14px; }
+
+/* News column */
+.home__news { list-style: none; margin: 0; padding: 0; }
+.home__news li { padding: 14px 0; border-bottom: 1px solid var(--home-rule); font-size: 15px; line-height: 1.55; }
+.home__news li:first-child { padding-top: 0; }
+.home__news time { display: block; margin-bottom: 4px; font: 700 12px system-ui, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--home-sea); }
