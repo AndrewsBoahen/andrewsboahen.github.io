@@ -8,7 +8,8 @@ layout: default
   the site header, followed by the page content in the theme's normal column.
   The band's text and photo come from the page's front matter (`hero:`); the
   photo falls back to `author.avatar`, and location and profile links come from
-  `author:` in _config.yml, so nothing needs editing here. Styles live in assets/css/home.css.
+  `author:` in _config.yml, so nothing needs editing here. Styles live in assets/css/home.css; the news "Read more"
+  buttons come from assets/js/home.js.
 {% endcomment %}
 {% include base_path %}
 <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
@@ -44,3 +45,4 @@ layout: default
     {{ content }}
   </div>
 </main>
+<script src="{{ '/assets/js/home.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
