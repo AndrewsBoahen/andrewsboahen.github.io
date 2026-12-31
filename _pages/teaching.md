@@ -5,141 +5,53 @@ permalink: /teaching/
 author_profile: true
 ---
 
-## Teaching Philosophy
-
-I approach teaching statistics as $\color{#00a0d1}{\text{building intuition first, formalism second}}$. My primary goal as an instructor is to help students discover their intellectual potential and develop the confidence to think critically and logically. I strive to make students embrace mistakes not as failures but as valuable windows into their gaps in understanding. To be able to achieve this goal, I require an active participation from my audience and tend to pause and ask  “What should the next step be, and why?”. In proof-intensive courses, I frequently encourage students to articulate the role of every assumption and explore what happens when those assumptions fail.
-
-## $\color{red}\text{Michigan State University}$
-
-### STT 874: Introduction to Bayesian Analysis
-**Grader · Fall 2026**
-
-First-semester graduate course covering Bayesian estimation, credible intervals, hypothesis testing using Bayes factors, Bayesian decision theory, computational techniques, including conjugate analysis, Monte Carlo methods, Markov chain Monte Carlo (MCMC), Gibbs sampling, and Metropolis–Hastings algorithms. The course also explores Bayesian linear and generalized linear models, hierarchical Bayesian models, model comparison, model selection, and Bayesian prediction. 
-
-**Responsibilities:** Graded weekly assignments and provided feedback to graduate students  
-**Instructor:** [Dr. Guanyu Hu](https://directory.natsci.msu.edu/directory/Profiles/Person/105576)  
-**Enrollment:** ~11 students
-
-### STT 465: Bayesian Statistical Methods
-**Grader · Fall 2026**
-
-First-semester undergraduate course covering fundamental principles and methods of Bayesian data analysis including  prior and posterior distributions, likelihood functions, Bayes’ theorem, Bayesian estimation, credible inter-
-vals, hypothesis testing using Bayes factors, and Bayesian decision theory. Appropriate computational techniques are also covered. 
-
-**Responsibilities:** Graded weekly assignments and provided feedback to undergraduate students  
-**Instructor:** [Dr. Guanyu Hu](https://directory.natsci.msu.edu/directory/Profiles/Person/105576)  
-**Enrollment:** ~40 students
-
-### STT 481: Capstone in Statistics 
-**Grader · Fall 2026**
-
-First-semester undergraduate course covering advanced statistical modeling, preliminary data analysis, machine learning, statistical software (Python), Statistical analysis of data and data visualization
-
-**Responsibilities:** Graded weekly Python notebooks and provided feedback to undergraduate students  
-**Instructor:** [Dr. Yue Xing](https://sites.google.com/site/xingyuecuhk/)  
-**Enrollment:** ~30 students
-
-### STT 882: Probability Theory II 
-**Grader · Spring 2026**
-
-Second-semester graduate course covering extensions of the CLT, martingale theory and Brownian motion. 
-
-**Responsibilities:** Graded weekly assignments and provided feedback to graduate students preparing for the qualifying exams  
-**Instructor:** [Prof. Shlomo Levental](https://directory.natsci.msu.edu/directory/Profiles/Person/102576)  
-**Enrollment:** ~12 students
-
-### STT 872: Statistical Inference I 
-**Grader · Spring 2026**
-
-Second-semester graduate course covering advanced theoretical statistics, decision theory, point and interval estimation, and hypothesis testing. 
-
-**Responsibilities:** Graded weekly problem sets and provided feedback to graduate students preparing for the qualifying exams.  
-**Instructor:** [Dr. Shrijita Bhattacharya](https://shrijitabhattacharya.github.io)  
-**Enrollment:** ~12 students
-
-### STT 843: Multivariate Analysis
-**Grader · Spring 2026**
-
-Second-semester graduate course covering advanced Multivariate normal distribution, tests of hypotheses on means, multivariate analysis of variance, discriminant analysis, principal components and factor analysis.  
-
-**Responsibilities:** Graded \& drafted solutions to weekly problem sets. I also provided feedback to enrolled students.  
-**Instructor:** [Dr. Guanqun Cao](https://sites.google.com/view/guanquncaowebpage)  
-**Enrollment:** ~10 students
-
-### STT 200: Statistical Methods
-**Instructor · Summer 2023**
-
-Undergraduate course covering data analysis, informal probability models and random variables, randomization-based inference, confidence intervals, and simple linear regression  
-
-**Responsibilities:** Held weekly office hours to work through course concepts and problem sets with students, and collaborated with the instructional team in weekly meetings to design and grade homework, midterms, and final exams.  
-**Enrollment:** ~30 students
-
-### STT 200: Statistical Methods
-**Teaching Assistant · Fall 2022, Spring 2023, Fall 2023, Spring 2024, Fall 2024, Spring 2025, Fall 2026**
-
-Undergraduate course covering data analysis, informal probability models and random variables, randomization-based inference, confidence intervals, and simple linear regression  
-
-**Responsibilities:** Led weekly recitation sections; hosted office hours at the Statistics Learning Center; graded recitations and exams.  
-**Instructor:** [Camille Fairbourn](https://directory.natsci.msu.edu/Directory/Profiles/Person/102579?org=2&group=152)  
-**Enrollment:** ~90 students
-
-## $\color{red}\text{University of Ghana}$
-
-### STAT 221: Introductory Probability I
-**Teaching Assistant · Fall 2019**
-
-Undergraduate course covering foundational probability laws, random variables, and standard discrete and continuous distributions.
-
-**Responsibilities:** Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homeworks.
-**Instructor:** [Prof. Louis Asiedu](https://www.ug.edu.gh/statistics/people/prof-louis-asiedu)  
-**Enrollment:** ~100 students
-
-### ACTU 407: Survival Analysis and Modelling 
-**Teaching Assistant · Fall 2019**
-
-Undergraduate course introducing survival analysis and its real life applications. The course covered topics such as, survival distribution functions, force of mortality, hazard rates, parametric and non-parametric methods to estimate survival probabilities.
-
-**Responsibilities:** Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homeworks.
-**Instructor:** [Prof. Louis asiedu](https://www.ug.edu.gh/statistics/people/prof-louis-asiedu)  
-**Enrollment:** ~20 students
-
-
-### STAT 451: Introduction to Stochastic Processes 
-**Teaching Assistant · Fall 2019**
-
-Undergraduate course covering discrete and continuous time processes, Markov  chains, random  walks, birth  and  death processes, random trees and Galton-Watson processes,
-
-**Responsibilities:** Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homeworks.
-**Instructor:** [Prof. Louis asiedu](https://www.ug.edu.gh/statistics/people/prof-louis-asiedu)  
-**Enrollment:** ~20 students
-
-
-### STAT 608: Biostatistical Processes  
-**Teaching Assistant · Spring 2020**
-
-Graduate course covering various modelling techniques and their applicability to data mainly in the fields of Biology and Medicine. Some topics include: Deterministic and Stochastic Models of Population Change; the concept and structure of life tables, competing risks of illness and death, survival and life expectancy of populations at risk.
-
-**Responsibilities:** Conducted weekly tutorial sections by solving custom problem sets; graded exams and homeworks.  
-**Instructor:** [Prof. Louis asiedu](https://www.ug.edu.gh/statistics/people/prof-louis-asiedu)  
-**Enrollment:** ~15 students
-
-
-### STAT 446: Multivariate Methods  
-**Teaching Assistant · Spring 2020**
-
-Undergraduate course introducing the theory and methods of multivariate data analysis. Topics discussed included: Estimation and Tests of Hypotheses, Profile Analysis, Discriminant Analysis, Factor Analysis, Principal  Component Analysis  and  Cluster Analysis.
-
-**Responsibilities:** Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homeworks.
-**Instructor:** [Prof. Louis asiedu](https://www.ug.edu.gh/statistics/people/prof-louis-asiedu)  
-**Enrollment:** ~35 students
-
-<!--
-
-## Valley view university
-
-### Teaching Assistant
-
-## Guest Lectures & Workshops
-
-- **[Talk / lecture title]** — [Venue], [Date]. Brief one-line description.
-- **[Talk / lecture title]** — [Venue], [Date]. Brief one-line description. -->
+<link rel="stylesheet" href="{{ '/assets/css/teaching.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<div id="abt">
+<h1>Teaching</h1>
+<h2>Teaching philosophy</h2>
+<div id="philosophy">
+<p>I teach statistics by building intuition first and introducing formalism second. I often pause in the middle of a problem and ask, <strong>“What should the next step be, and why?”</strong> The answer tells me how students are thinking and where we might need to slow down.</p>
+<p>When a student makes a mistake, I want to understand the reasoning behind it. A wrong answer can give us a useful place to start. We can retrace the argument together and find the step where a different choice would change the result.</p>
+<p>In a proof, I ask students to identify where each assumption enters the argument. What would happen if we removed it? My hope is that students leave my classroom confident enough to question a result, explain their reasoning and recognize when a method applies.</p>
+</div>
+<a id="philosophy-download" download="Andrews-Boahen-Teaching-Philosophy.txt" href="#" hidden>Download teaching philosophy (.txt)</a>
+<div class="stats"><span><b>12</b>Distinct courses</span><span><b>2</b>Universities</span><span><b>3</b>Teaching roles</span></div>
+<h2>Teaching experience</h2>
+<p class="meta">Select a course to see the term, enrollment and my responsibilities.</p>
+<h3>Michigan State University</h3>
+<details open class="featured"><summary><strong>STT 200: Statistical Methods</strong><em>Instructor</em></summary>
+<div class="info"><p class="meta">Summer 2023 · About 30 students</p><p>Undergraduate course covering data analysis, informal probability models and random variables, randomization-based inference, confidence intervals, and simple linear regression.</p><p><strong>Responsibilities:</strong> Held weekly office hours to work through course concepts and problem sets with students, and collaborated with the instructional team in weekly meetings to design and grade homework, midterms, and final exams.</p></div></details>
+<details><summary><strong>STT 200: Statistical Methods</strong><em>Teaching Assistant</em></summary>
+<div class="info"><p class="meta">Fall 2022, Spring 2023, Fall 2023, Spring 2024, Fall 2024, Spring 2025, Fall 2026 · About 90 students · Instructor: <a href="https://directory.natsci.msu.edu/Directory/Profiles/Person/102579?org=2&amp;group=152">Camille Fairbourn</a></p><p>Undergraduate course covering data analysis, informal probability models and random variables, randomization-based inference, confidence intervals, and simple linear regression.</p><p><strong>Responsibilities:</strong> Led weekly recitation sections; hosted office hours at the Statistics Learning Center; graded recitations and exams.</p></div></details>
+<details><summary><strong>STT 874: Introduction to Bayesian Analysis</strong><em>Grader</em></summary>
+<div class="info"><p class="meta">Fall 2026 · About 11 students · Instructor: <a href="https://directory.natsci.msu.edu/directory/Profiles/Person/105576">Dr. Guanyu Hu</a></p><p>First-semester graduate course covering Bayesian estimation, credible intervals, hypothesis testing using Bayes factors, Bayesian decision theory, and computational techniques, including conjugate analysis, Monte Carlo methods, Markov chain Monte Carlo (MCMC), Gibbs sampling, and Metropolis–Hastings algorithms. The course also explores Bayesian linear and generalized linear models, hierarchical Bayesian models, model comparison, model selection, and Bayesian prediction.</p><p><strong>Responsibilities:</strong> Graded weekly assignments and provided feedback to graduate students.</p></div></details>
+<details><summary><strong>STT 465: Bayesian Statistical Methods</strong><em>Grader</em></summary>
+<div class="info"><p class="meta">Fall 2026 · About 40 students · Instructor: <a href="https://directory.natsci.msu.edu/directory/Profiles/Person/105576">Dr. Guanyu Hu</a></p><p>First-semester undergraduate course covering fundamental principles and methods of Bayesian data analysis, including prior and posterior distributions, likelihood functions, Bayes’ theorem, Bayesian estimation, credible intervals, hypothesis testing using Bayes factors, and Bayesian decision theory. Appropriate computational techniques are also covered.</p><p><strong>Responsibilities:</strong> Graded weekly assignments and provided feedback to undergraduate students.</p></div></details>
+<details><summary><strong>STT 481: Capstone in Statistics</strong><em>Grader</em></summary>
+<div class="info"><p class="meta">Fall 2026 · About 30 students · Instructor: <a href="https://sites.google.com/site/xingyuecuhk/">Dr. Yue Xing</a></p><p>First-semester undergraduate course covering advanced statistical modeling, preliminary data analysis, machine learning, statistical software (Python), statistical analysis of data, and data visualization.</p><p><strong>Responsibilities:</strong> Graded weekly Python notebooks and provided feedback to undergraduate students.</p></div></details>
+<details><summary><strong>STT 882: Probability Theory II</strong><em>Grader</em></summary>
+<div class="info"><p class="meta">Spring 2026 · About 12 students · Instructor: <a href="https://directory.natsci.msu.edu/directory/Profiles/Person/102576">Prof. Shlomo Levental</a></p><p>Second-semester graduate course covering extensions of the CLT, martingale theory, and Brownian motion.</p><p><strong>Responsibilities:</strong> Graded weekly assignments and provided feedback to graduate students preparing for the qualifying exams.</p></div></details>
+<details><summary><strong>STT 872: Statistical Inference I</strong><em>Grader</em></summary>
+<div class="info"><p class="meta">Spring 2026 · About 12 students · Instructor: <a href="https://shrijitabhattacharya.github.io">Dr. Shrijita Bhattacharya</a></p><p>Second-semester graduate course covering advanced theoretical statistics, decision theory, point and interval estimation, and hypothesis testing.</p><p><strong>Responsibilities:</strong> Graded weekly problem sets and provided feedback to graduate students preparing for the qualifying exams.</p></div></details>
+<details><summary><strong>STT 843: Multivariate Analysis</strong><em>Grader</em></summary>
+<div class="info"><p class="meta">Spring 2026 · About 10 students · Instructor: <a href="https://sites.google.com/view/guanquncaowebpage">Dr. Guanqun Cao</a></p><p>Second-semester graduate course covering the multivariate normal distribution, tests of hypotheses on means, multivariate analysis of variance, discriminant analysis, principal components, and factor analysis.</p><p><strong>Responsibilities:</strong> Graded and drafted solutions to weekly problem sets, and provided feedback to enrolled students.</p></div></details>
+<h3>University of Ghana</h3>
+<details><summary><strong>STAT 608: Biostatistical Processes</strong><em>Teaching Assistant</em></summary>
+<div class="info"><p class="meta">Spring 2020 · About 15 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Graduate course covering various modelling techniques and their applicability to data, mainly in biology and medicine. Topics include deterministic and stochastic models of population change; the concept and structure of life tables; competing risks of illness and death; and survival and life expectancy of populations at risk.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; graded exams and homework.</p></div></details>
+<details><summary><strong>STAT 446: Multivariate Methods</strong><em>Teaching Assistant</em></summary>
+<div class="info"><p class="meta">Spring 2020 · About 35 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Undergraduate course introducing the theory and methods of multivariate data analysis. Topics included estimation and tests of hypotheses, profile analysis, discriminant analysis, factor analysis, principal component analysis, and cluster analysis.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homework.</p></div></details>
+<details><summary><strong>STAT 221: Introductory Probability I</strong><em>Teaching Assistant</em></summary>
+<div class="info"><p class="meta">Fall 2019 · About 100 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Undergraduate course covering foundational probability laws, random variables, and standard discrete and continuous distributions.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homework.</p></div></details>
+<details><summary><strong>ACTU 407: Survival Analysis and Modelling</strong><em>Teaching Assistant</em></summary>
+<div class="info"><p class="meta">Fall 2019 · About 20 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Undergraduate course introducing survival analysis and its real-life applications. The course covered topics such as survival distribution functions, force of mortality, hazard rates, and parametric and non-parametric methods to estimate survival probabilities.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homework.</p></div></details>
+<details><summary><strong>STAT 451: Introduction to Stochastic Processes</strong><em>Teaching Assistant</em></summary>
+<div class="info"><p class="meta">Fall 2019 · About 20 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Undergraduate course covering discrete and continuous time processes, Markov chains, random walks, birth and death processes, random trees, and Galton–Watson processes.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homework.</p></div></details>
+<h2>Mentoring and instructional leadership</h2>
+<div class="mentors">
+<p><strong>Graduate Student Instructional Leader</strong><br>Michigan State University · 2025–2026</p>
+<p><strong>Graduate Student Mentor</strong><br>Michigan State University · 2023–2025</p>
+<p><strong>Volunteer Research Mentor</strong><br>Lumiere Education · 2024–2025</p>
+<p>I mentored high school students conducting research in statistics, mathematics and artificial intelligence.</p>
+</div>
+</div>
+<script src="{{ '/assets/js/teaching.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
