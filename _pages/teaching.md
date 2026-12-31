@@ -19,7 +19,7 @@ author_profile: true
 <div class="stats"><span><b>12</b>Distinct courses</span><span><b>2</b>Universities</span><span><b>3</b>Teaching roles</span></div>
 <h2>Teaching experience</h2>
 <p class="meta">Select a course to see the term, enrollment and my responsibilities.</p>
-<h3>Michigan State University</h3>
+<h2>Michigan State University</h2>
 <details open class="featured"><summary><strong>STT 200: Statistical Methods</strong><em>Instructor</em></summary>
 <div class="info"><p class="meta">Summer 2023 · About 30 students</p><p>Undergraduate course covering data analysis, informal probability models and random variables, randomization-based inference, confidence intervals, and simple linear regression.</p><p><strong>Responsibilities:</strong> Held weekly office hours to work through course concepts and problem sets with students, and collaborated with the instructional team in weekly meetings to design and grade homework, midterms, and final exams.</p></div></details>
 <details><summary><strong>STT 200: Statistical Methods</strong><em>Teaching Assistant</em></summary>
@@ -36,7 +36,7 @@ author_profile: true
 <div class="info"><p class="meta">Spring 2026 · About 12 students · Instructor: <a href="https://shrijitabhattacharya.github.io">Dr. Shrijita Bhattacharya</a></p><p>Second-semester graduate course covering advanced theoretical statistics, decision theory, point and interval estimation, and hypothesis testing.</p><p><strong>Responsibilities:</strong> Graded weekly problem sets and provided feedback to graduate students preparing for the qualifying exams.</p></div></details>
 <details><summary><strong>STT 843: Multivariate Analysis</strong><em>Grader</em></summary>
 <div class="info"><p class="meta">Spring 2026 · About 10 students · Instructor: <a href="https://sites.google.com/view/guanquncaowebpage">Dr. Guanqun Cao</a></p><p>Second-semester graduate course covering the multivariate normal distribution, tests of hypotheses on means, multivariate analysis of variance, discriminant analysis, principal components, and factor analysis.</p><p><strong>Responsibilities:</strong> Graded and drafted solutions to weekly problem sets, and provided feedback to enrolled students.</p></div></details>
-<h3>University of Ghana</h3>
+<h2>University of Ghana</h2>
 <details><summary><strong>STAT 608: Biostatistical Processes</strong><em>Teaching Assistant</em></summary>
 <div class="info"><p class="meta">Spring 2020 · About 15 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Graduate course covering various modelling techniques and their applicability to data, mainly in biology and medicine. Topics include deterministic and stochastic models of population change; the concept and structure of life tables; competing risks of illness and death; and survival and life expectancy of populations at risk.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; graded exams and homework.</p></div></details>
 <details><summary><strong>STAT 446: Multivariate Methods</strong><em>Teaching Assistant</em></summary>
