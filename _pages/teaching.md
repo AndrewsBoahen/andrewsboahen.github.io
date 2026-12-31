@@ -7,7 +7,7 @@ author_profile: true
 
 <link rel="stylesheet" href="{{ '/assets/css/teaching.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <div id="abt">
-<h1>Teaching</h1>
+<h2>Teaching</h2>
 <h2>Teaching philosophy</h2>
 <div id="philosophy">
 <p>I teach statistics by building intuition first and introducing formalism second. I often pause in the middle of a problem and ask, <strong>“What should the next step be, and why?”</strong> The answer tells me how students are thinking and where we might need to slow down.</p>
