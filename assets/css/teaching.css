@@ -33,6 +33,10 @@
 #abt details.more[open] .more__close{display:inline}
 #abt p.download{margin:4px 0 0}
 
+/* Student feedback quotes inside the teaching philosophy */
+#abt blockquote.feedback{margin:0 0 16px;padding:2px 0 2px 16px;border:0;border-left:3px solid var(--bright);background:none;font-style:italic;font-size:15px;color:#405d70}
+#abt blockquote.feedback cite{display:block;margin-top:2px;font-size:13px;font-style:normal}
+
 /* At-a-glance numbers */
 #abt .stats{display:grid;grid-template-columns:repeat(3,1fr);background:#f0f8fd;text-align:center;padding:18px 0;margin:26px 0;border-radius:12px;font-size:14px}
 #abt .stats span+span{border-left:1px solid #bddcea}
