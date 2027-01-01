@@ -43,7 +43,7 @@ author_profile: true
 <figure hidden id="abplot">
 <h3>Try calibrating a simple simulator</h3>
 <p>Move the slider to change the slope of the dashed line. How close can you get to the physical response?</p>
-<div class="controls"><b style="color:#006d99">━ Physical response</b><b style="color:#ac471f">┄ Simulator θx</b></div>
+<div class="controls"><b style="color:#00a0d1">━ Physical response</b><b style="color:#ac471f">┄ Simulator θx</b></div>
 <svg viewBox="0 0 540 244" role="img" aria-label="The curved physical response rises and flattens. The straight simulator line changes slope with theta.">
 <path d="M36 16H522 M36 96H522 M36 176H522 M36 16V216H522" fill="none" stroke="#bed3df"/>
 <g font-family="system-ui" font-size="15" fill="#385569"><text x="13" y="21">5</text><text x="13" y="101">3</text><text x="13" y="181">1</text><text x="32" y="236">0</text><text x="272" y="236">x</text><text x="515" y="236">1</text></g>
