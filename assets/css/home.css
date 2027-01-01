@@ -74,9 +74,14 @@
 }
 .home-hero__role { margin: 0 0 6px; font-size: 19px; font-weight: 600; color: #ffffff; }
 .home-hero__location { margin: 0 0 16px; font-size: 15px; color: rgba(255, 255, 255, 0.85); }
+/* The tagline spans exactly the width of the links row below it: width 0 keeps
+   it from widening the text column, and min-width 100% then fills that column,
+   whose width is set by the widest other line (the row of link buttons). */
 .home-hero__tagline {
+  box-sizing: border-box;
+  width: 0;
+  min-width: 100%;
   margin: 0 0 22px;
-  max-width: 620px;
   padding-left: 14px;
   border-left: 3px solid rgba(255, 255, 255, 0.6);
   font-size: 17px;
