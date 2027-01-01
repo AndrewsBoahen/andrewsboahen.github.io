@@ -1,0 +1,40 @@
+{% comment %}
+  talk-map.html: interactive map of talk locations for the Talks page.
+
+  Usage (in _pages/talks.html):  {% include talk-map.html %}
+
+  Each talk in _talks/ is placed using its `location:` text, looked up in
+  _data/talk_locations.yml. Talks at the same place share one marker, and
+  nearby markers merge into numbered clusters when zoomed out. Talks with no
+  entry in that file (such as "Virtual") are listed on the page but not mapped;
+  the caption counts talks whose location is "Virtual" or "Online".
+
+  Map drawing: assets/js/talk-map.js. Styles: assets/css/talk-map.css.
+  Uses Leaflet and Leaflet.markercluster from the unpkg CDN.
+{% endcomment %}
+{%- assign map_total = 0 -%}
+{%- assign map_placed = 0 -%}
+{%- assign map_virtual = 0 -%}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
+<link rel="stylesheet" href="{{ '/assets/css/talk-map.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<div class="talk-map">
+<div id="talk-map" class="talk-map__canvas" role="region" aria-label="Map of talk locations"></div>
+<script type="application/json" id="talk-map-data">[
+{%- for t in site.talks -%}
+{%- assign map_total = map_total | plus: 1 -%}
+{%- assign loc_text = t.location | downcase | strip -%}
+{%- if loc_text == 'virtual' or loc_text == 'online' -%}{%- assign map_virtual = map_virtual | plus: 1 -%}{%- endif -%}
+{%- assign loc = site.data.talk_locations[t.location] -%}
+{%- if loc -%}
+{%- if map_placed > 0 %},{% endif -%}
+{%- assign map_placed = map_placed | plus: 1 -%}
+{"title":{{ t.title | jsonify }},"venue":{{ t.venue | jsonify }},"location":{{ t.location | jsonify }},"date":{{ t.date | date: "%B %Y" | jsonify }},"sort":{{ t.date | date: "%Y%m%d" | jsonify }},"lat":{{ loc.lat }},"lng":{{ loc.lng }}}
+{%- endif -%}
+{%- endfor -%}
+]</script>
+<p class="talk-map__caption">{{ map_total }} talks in total. Click a marker to see the talks given there{% if map_virtual > 0 %}; {{ map_virtual }} virtual talk{% if map_virtual != 1 %}s are{% else %} is{% endif %} listed below but not on the map{% endif %}.</p>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
+<script src="{{ '/assets/js/talk-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
