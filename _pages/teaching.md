@@ -59,7 +59,7 @@ author_profile: true
 <div class="info"><p class="meta">Fall 2019 · About 20 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Undergraduate course introducing survival analysis and its real-life applications. The course covered topics such as survival distribution functions, force of mortality, hazard rates, and parametric and non-parametric methods to estimate survival probabilities.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homework.</p></div></details>
 <details><summary><strong>STAT 451: Introduction to Stochastic Processes</strong><em>Teaching Assistant</em></summary>
 <div class="info"><p class="meta">Fall 2019 · About 20 students · Instructor: <a href="https://www.ug.edu.gh/statistics/people/prof-louis-asiedu">Prof. Louis Asiedu</a></p><p>Undergraduate course covering discrete and continuous time processes, Markov chains, random walks, birth and death processes, random trees, and Galton–Watson processes.</p><p><strong>Responsibilities:</strong> Conducted weekly tutorial sections by solving custom problem sets; hosted office hours for students needing extra help with the material; graded exams and homework.</p></div></details>
-<h2 class="page-title">Mentoring and instructional leadership</h2>
+<h2 class="page-title" style="margin-top: 2rem;">Mentoring and instructional leadership</h2>
 <div class="mentors">
 <p><strong>Graduate Student Instructional Leader</strong><br>Michigan State University · 2025–2026</p>
 <p><strong>Graduate Student Mentor</strong><br>Michigan State University · 2023–2025</p>
