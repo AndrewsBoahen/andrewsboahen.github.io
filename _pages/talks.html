@@ -36,6 +36,8 @@ author_profile: true
 <hr class="talks-rule">
 <p class="talks-subtitle">Selected conference presentations, invited seminars, and workshops.</p>
 
+{% include talk-map.html %}
+
 {% assign talks_sorted = site.talks | sort: 'date' | reverse %}
 {% assign by_year = talks_sorted | group_by_exp: "t", "t.date | date: '%Y'" %}
 
