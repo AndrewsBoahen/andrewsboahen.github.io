@@ -17,10 +17,10 @@
 #abr figure[hidden]{display:none}#abr figure{display:block;background:#f2f9fd;border-radius:14px;padding:5%;margin:22px 0;width:100%;font-size:15px}
 #abr svg{display:block;width:100%;height:auto;margin:10px 0}
 #abr .controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-#abr button{background:#006d99;color:white;border:0;border-radius:6px;padding:10px 14px;cursor:pointer;font:600 14px system-ui}
+#abr button{background:var(--sea);color:white;border:0;border-radius:6px;padding:10px 14px;cursor:pointer;font:600 14px system-ui}
 #abr button:disabled{opacity:.65;cursor:default}
 #abr input{width:100%;accent-color:var(--blue);margin:12px 0;cursor:pointer;padding:0}
-#abr output{display:inline;font:600 16px system-ui;color:#006d99}
+#abr output{display:inline;font:600 16px system-ui;color:var(--sea)}
 #abr details{border-bottom:1px solid #d7e5ef;padding:14px 0}
 #abr section>details:last-child{border-bottom:0}
 #abr summary{cursor:pointer;font-weight:600;color:var(--black)}
