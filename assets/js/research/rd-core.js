@@ -24,14 +24,14 @@
   /* Colour palette: matches the site (sea, bright blue, ink, rust)      */
   /* ------------------------------------------------------------------ */
   RD.colors = {
-    accent: '#006d99',      // site "sea" blue: posterior mean / primary series
+    accent: '#00a0d1',      // site blue: posterior mean / primary series
     bright: '#00a0d1',      // site bright blue
     band: 'rgba(0,160,209,0.20)',
     data: '#16354a',        // site ink: observations, outlines
     truth: '#8a9aa5',       // reference curves (dashed)
     highlight: '#a54a19',   // site rust accent: newest point / selection
     secondary: '#a54a19',
-    sample: 'rgba(0,109,153,0.55)',
+    sample: 'rgba(0,160,209,0.55)',
     grid: '#cbdfea',
     axis: '#9fb6c4',
     text: '#385569'
