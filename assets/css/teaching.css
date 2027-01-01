@@ -20,6 +20,19 @@
 #abt blockquote.quote{margin:0 0 20px;padding:14px 18px;border:0;border-left:4px solid var(--bright);background:#f2f9fd;border-radius:0 10px 10px 0;font-style:italic;color:#405d70}
 #abt blockquote.quote cite{display:block;margin-top:6px;font-size:14px;font-style:normal}
 
+/* Teaching philosophy: first paragraph shown, the rest behind "Read more".
+   Uses <details class="more">, so it works without JavaScript. These rules
+   override the course-row styles that other <details> on this page use. */
+#abt details.more{border:0;padding:0;margin:0 0 12px}
+#abt details.more>summary{display:inline-flex;grid-template-columns:none;gap:4px;padding:0;margin:0 0 12px;background:none;font-weight:600;color:var(--blue)}
+#abt details.more>summary:after{content:"▸";font-size:14px;color:inherit}
+#abt details.more[open]>summary:after{content:"▾"}
+#abt details.more>summary:hover,#abt details.more>summary:focus-visible{background:none;text-decoration:underline}
+#abt details.more .more__close{display:none}
+#abt details.more[open] .more__open{display:none}
+#abt details.more[open] .more__close{display:inline}
+#abt p.download{margin:4px 0 0}
+
 /* At-a-glance numbers */
 #abt .stats{display:grid;grid-template-columns:repeat(3,1fr);background:#f0f8fd;text-align:center;padding:18px 0;margin:26px 0;border-radius:12px;font-size:14px}
 #abt .stats span+span{border-left:1px solid #bddcea}
