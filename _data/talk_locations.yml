@@ -1,0 +1,16 @@
+# Map coordinates for talk locations, used by the map on the Talks page
+# (_includes/talk-map.html).
+#
+# Each key must match a talk's `location:` exactly, as written in its file in
+# _talks/. Talks whose location is not listed here (for example "Virtual") are
+# still listed on the page but do not get a map marker.
+#
+# To add a new place: add its `location` text below with its latitude and
+# longitude (decimal degrees; west and south are negative).
+
+"Berkeley, CA":                      { lat: 37.8715, lng: -122.2730 }
+"Chicago, IL":                       { lat: 41.8781, lng: -87.6298 }
+"Michigan State University, MI":     { lat: 42.7018, lng: -84.4822 }
+"Minneapolis, MN":                   { lat: 44.9778, lng: -93.2650 }
+"New York, NY":                      { lat: 40.7128, lng: -74.0060 }
+"Albuquerque, NM":                   { lat: 35.0844, lng: -106.6504 }
