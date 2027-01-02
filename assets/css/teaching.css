@@ -4,7 +4,7 @@
  * The wrapper has no padding, width cap or centring of its own, so the text
  * starts at the theme's column edge, as on the Research page.
  */
-#abt{--ink:#18364a;--blue:#00a0d1;--bright:#00a0d1;font:16px/1.6 system-ui,sans-serif;color:var(--ink);background:white;padding:0;max-width:none;margin:0}
+#abt{--ink:#18364a;--blue:#00a0d1;--bright:#00a0d1;font:16px/1.6 system-ui,sans-serif;color:var(--ink);background:transparent;padding:0;max-width:none;margin:0}
 #abt h1,#abt h2,#abt h3{font-family:Georgia,serif;font-weight:400;line-height:1.2;border:0;padding:0;margin:0 0 14px;letter-spacing:-.02em;color:inherit}
 #abt h1{font-size:clamp(38px,5vw,52px)}
 #abt h1:after{content:"";display:block;width:64px;height:4px;background:var(--bright);margin-top:14px}
@@ -64,3 +64,13 @@
   #abt summary:after{grid-row:1/3;grid-column:2}
   #abt .stats{font-size:12px}
 }
+
+/* Night mode: follow the theme's text and border colours (the site's toggle
+   sets html[data-theme="dark"]) and swap the pale blue tints for a faint light tint. */
+html[data-theme="dark"] #abt{--ink:var(--global-text-color)}
+html[data-theme="dark"] #abt blockquote.quote,html[data-theme="dark"] #abt blockquote.feedback,html[data-theme="dark"] #abt .meta{color:var(--global-text-color-light)}
+html[data-theme="dark"] #abt blockquote.quote,html[data-theme="dark"] #abt .stats,html[data-theme="dark"] #abt .featured{background:rgba(255,255,255,.06)}
+html[data-theme="dark"] #abt summary:hover,html[data-theme="dark"] #abt summary:focus-visible{background:rgba(255,255,255,.08)}
+html[data-theme="dark"] #abt details.more>summary:hover,html[data-theme="dark"] #abt details.more>summary:focus-visible{background:none}
+html[data-theme="dark"] #abt details{border-bottom-color:var(--global-border-color)}
+html[data-theme="dark"] #abt .stats span+span{border-left-color:var(--global-border-color)}

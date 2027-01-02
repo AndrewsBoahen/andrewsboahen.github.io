@@ -2,7 +2,7 @@
  * research.css: styles for the Research page (_pages/research.md).
  * Every rule is scoped to #abr, the page's wrapper, so nothing affects other pages.
  */
-#abr{--ink:#16354a;--sea:#00a0d1;--blue:#00a0d1;--black: #000;color:var(--ink);font:17px/1.6 system-ui,sans-serif;background:white;padding:0;max-width:none;margin:0}
+#abr{--ink:#16354a;--sea:#00a0d1;--blue:#00a0d1;--black: #000;color:var(--ink);font:17px/1.6 system-ui,sans-serif;background:transparent;padding:0;max-width:none;margin:0}
 #abr *{box-sizing:border-box}
 #abr h1,#abr h2,#abr h3{color:inherit;font-family:Georgia,serif;font-weight:normal;line-height:1.15;letter-spacing:-.025em;border:0;padding:0;margin:10px 0 16px}
 #abr h1{font-size:clamp(36px,5vw,54px)}
@@ -30,3 +30,11 @@
 #abr canvas{display:block;width:100%;height:270px;background:white;border-radius:8px}
 #abr canvas[data-rd=canvas-map]{cursor:crosshair}
 #abr figure label{display:flex;justify-content:space-between;gap:10px}
+
+/* Night mode: follow the theme's text and border colours (the site's toggle
+   sets html[data-theme="dark"]). The interactive figures stay light panels,
+   like pictures, so their drawings keep the colours they were designed with. */
+html[data-theme="dark"] #abr{--ink:var(--global-text-color);--black:var(--global-text-color)}
+html[data-theme="dark"] #abr section{border-top-color:var(--global-border-color)}
+html[data-theme="dark"] #abr details{border-bottom-color:var(--global-border-color)}
+html[data-theme="dark"] #abr figure{color:#16354a}

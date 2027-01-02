@@ -230,9 +230,9 @@
   box-sizing: border-box;
   border-radius: 50%;
   background: var(--home-ink);
-  box-shadow: 0 0 0 4px #ffffff;
+  box-shadow: 0 0 0 4px var(--global-bg-color, #ffffff);
 }
-.home__timeline li.is-current::before { background: #ffffff; border: 3px solid var(--home-ink); }
+.home__timeline li.is-current::before { background: var(--global-bg-color, #ffffff); border: 3px solid var(--home-ink); }
 .home__tl-year {
   position: absolute;
   top: 0;
@@ -251,5 +251,15 @@
   .home__timeline li::before { top: 3px; }
   .home__tl-year { position: static; display: block; margin-bottom: 2px; }
   /* stop the vertical line at the last dot */
-  .home__timeline li:last-child::after { content: ""; position: absolute; left: 5px; top: 18px; bottom: -8px; width: 4px; background: #ffffff; }
+  .home__timeline li:last-child::after { content: ""; position: absolute; left: 5px; top: 18px; bottom: -8px; width: 4px; background: var(--global-bg-color, #ffffff); }
+}
+
+/* Night mode: below the blue band, follow the theme's own text, border and
+   background colours (set on html[data-theme="dark"] by the site's toggle). */
+html[data-theme="dark"] {
+  --home-ink: var(--global-text-color);
+  --home-muted: var(--global-text-color-light);
+  --home-rule: var(--global-border-color);
+  --home-line: var(--global-border-color);
+  --home-soft: rgba(255, 255, 255, 0.06);
 }
