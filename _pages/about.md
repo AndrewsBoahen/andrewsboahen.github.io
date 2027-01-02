@@ -20,7 +20,7 @@ hero:
 <div class="home__columns">
 <div class="home__primary">
 <section aria-labelledby="about-heading">
-<h2 id="about-heading">About</h2>
+<h2 id="about-heading">About Me</h2>
 <blockquote class="home__quote">“We are a sum total of what we have learned from all who have taught us, both great and small.”<cite>Dr. Myles Munroe</cite></blockquote>
 <p>Hi! I'm Andrews Boahen, a Doctoral Candidate in the <a href="https://stt.natsci.msu.edu">Department of Statistics &amp; Probability</a> at Michigan State University, where I also earned my M.S. in Statistics. Under the mentorship of <a href="https://chihli.github.io">Prof. Chih-Li Sung</a>, I develop methods for <strong>statistical learning, adaptive experimental design and uncertainty quantification for complex systems.</strong></p>
 <p>Before coming to MSU, I earned a first-class B.Sc. in Actuarial Science from the <a href="https://www.ug.edu.gh/statistics/home">Department of Statistics &amp; Actuarial Science</a> at the <a href="https://www.ug.edu.gh">University of Ghana</a> and an M.S. in Mathematical Sciences with distinction from the African Institute for Mathematical Sciences (<a href="https://aims.edu.gh">AIMS-Ghana</a>), where I worked on large-deviation and extreme-value theory under the supervision of <a href="https://www.ug.edu.gh/statistics/people/prof-kwabena-doku-amponsah">Prof. Kwabena Doku-Amponsah</a>.</p>
