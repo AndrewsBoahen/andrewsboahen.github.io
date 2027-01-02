@@ -197,3 +197,59 @@
 /* News page: year headings with a little space between groups */
 .home--news section + section { margin-top: 32px; }
 .home--news h2 { font-size: 24px; }
+
+/* Education: horizontal timeline, oldest on the left. The line runs through
+   the dots; the last dot is hollow for the degree in progress. On phones it
+   turns into a vertical timeline. */
+.home__timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 24px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.home__timeline::before {               /* the line */
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 33px;
+  height: 2px;
+  background: var(--home-line);
+}
+.home__timeline li { position: relative; margin: 0; padding-top: 52px; }
+.home__timeline li::before {            /* the dot */
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 27px;
+  width: 14px;
+  height: 14px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: var(--home-ink);
+  box-shadow: 0 0 0 4px #ffffff;
+}
+.home__timeline li.is-current::before { background: #ffffff; border: 3px solid var(--home-ink); }
+.home__tl-year {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font: 700 14px system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  color: var(--home-ink);
+}
+.home__timeline h3 { margin: 0 0 2px; }
+.home__timeline p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--home-muted); }
+
+@media (max-width: 640px) {
+  .home__timeline { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .home__timeline::before { left: 6px; right: auto; top: 6px; bottom: 6px; width: 2px; height: auto; }
+  .home__timeline li { padding: 0 0 0 30px; }
+  .home__timeline li::before { top: 3px; }
+  .home__tl-year { position: static; display: block; margin-bottom: 2px; }
+  /* stop the vertical line at the last dot */
+  .home__timeline li:last-child::after { content: ""; position: absolute; left: 5px; top: 18px; bottom: -8px; width: 4px; background: #ffffff; }
+}
