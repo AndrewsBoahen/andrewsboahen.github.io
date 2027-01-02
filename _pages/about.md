@@ -36,11 +36,12 @@ hero:
 </section>
 <section aria-labelledby="education-heading">
 <h2 id="education-heading">Education</h2>
-<div class="home__cards">
-<div class="home__card"><h3>Ph.D. &amp; M.S., Statistics</h3><p>Michigan State University, 2027</p></div>
-<div class="home__card"><h3>M.Sc., Mathematical Sciences</h3><p>AIMS-Ghana, 2021</p></div>
-<div class="home__card"><h3>B.Sc., Actuarial Science</h3><p>University of Ghana, 2019</p></div>
-</div>
+<ol class="home__timeline">
+<li><span class="home__tl-year">2019</span><h3>B.Sc., Actuarial Science</h3><p>University of Ghana</p></li>
+<li><span class="home__tl-year">2021</span><h3>M.Sc., Mathematical Sciences</h3><p>AIMS-Ghana</p></li>
+<li><span class="home__tl-year">2026</span><h3>M.S., Statistics</h3><p>Michigan State University</p></li>
+<li class="is-current"><span class="home__tl-year">2027</span><h3>Ph.D., Statistics</h3><p>Michigan State University</p></li>
+</ol>
 </section>
 </div>
 <aside class="home__aside" aria-labelledby="news-heading">
