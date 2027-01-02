@@ -126,7 +126,7 @@
   border: 0;
   font: 400 29px/1.2 Georgia, serif;
   letter-spacing: -0.02em;
-  color: var(--home-ink);
+  color: var(--home-blue);
 }
 .home section + section { margin-top: 40px; }
 .home h3 { margin: 0 0 4px; padding: 0; border: 0; font-size: 17px; font-weight: 600; color: var(--home-ink); }
